@@ -1,0 +1,8 @@
+D:/POLMAN/Sistem Intelegent/projekVR/vrLab/.utmp/RelWithDebInfo/364f5405/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/POLMAN/Sistem Intelegent/projekVR/vrLab/.utmp/RelWithDebInfo/364f5405/arm64-v8a/CMakeFiles/rebuild_cache.dir
+D:/POLMAN/Sistem Intelegent/projekVR/vrLab/.utmp/RelWithDebInfo/364f5405/arm64-v8a/GameActivity/CMakeFiles/game.dir
+D:/POLMAN/Sistem Intelegent/projekVR/vrLab/.utmp/RelWithDebInfo/364f5405/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+D:/POLMAN/Sistem Intelegent/projekVR/vrLab/.utmp/RelWithDebInfo/364f5405/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
+D:/POLMAN/Sistem Intelegent/projekVR/vrLab/.utmp/RelWithDebInfo/364f5405/arm64-v8a/FramePacing/CMakeFiles/swappywrapper.dir
+D:/POLMAN/Sistem Intelegent/projekVR/vrLab/.utmp/RelWithDebInfo/364f5405/arm64-v8a/FramePacing/CMakeFiles/edit_cache.dir
+D:/POLMAN/Sistem Intelegent/projekVR/vrLab/.utmp/RelWithDebInfo/364f5405/arm64-v8a/FramePacing/CMakeFiles/rebuild_cache.dir

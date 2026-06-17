@@ -1,0 +1,3167 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+
+struct Action_1_tB8CA4FD5AE31D22DB74D262F9D03ACFA1C0B2CA8;
+struct Action_1_tCB862C932EAF49C2968D3AD96CEDF6D2DFED41F0;
+struct Action_1_tC8883CC83770BCBFCC1CAD1EFA99C647143569DC;
+struct BindableVariable_1_tAB8C2D23769D801C8E39D4AA927DD23AF0E6816C;
+struct Dictionary_2_t2FB52A1C9A5EF3BE7F06D41CF41259B9A0296ABC;
+struct Dictionary_2_t1A8FC8C012681D4B964E7A8A383FD3E718078AE9;
+struct Dictionary_2_t9B20C3EBA931E014FB6496226DAB71B59F7CC4EC;
+struct Dictionary_2_tF1266609C0E9EDEC0BE227973F4B2C73474967DD;
+struct Dictionary_2_t1E85CF9786F2C7C796C8CC2EB86ADA13A263ECAB;
+struct Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9;
+struct ExposedRegistrationList_1_t5A8F910702E4299554291FBA6E5E87D64C1EAE66;
+struct ExposedRegistrationList_1_t813417BD96B66B051D5AE2B9485DDCEFD7D93505;
+struct ExposedRegistrationList_1_t049303BDFCFEC5779F414D57C6B8C379C73E1D0F;
+struct Func_3_t3C59F9322C032EF2EC419F9538F86DFC0F4B1421;
+struct HashSetList_1_tCF3541C1916DB23E3E8D3E2D2C675B59FE3ACBAF;
+struct HashSetList_1_tCE34B4C28F58D67E795B058A35AD8A457BFB1175;
+struct HashSetList_1_t85FA4F6EDCA9A84D235398F53ED390EE2CE4DC98;
+struct HashSetList_1_tC0FA4922B36F37C46BA57A5B55C8B0A1FF78D9A2;
+struct HashSet_1_t109CCE87260348881F7ED50EEE3FFD003542DC8B;
+struct HashSet_1_t91EA27B234497F73858A13093DC591352DFD339A;
+struct IEqualityComparer_1_tAE94C8F24AD5B94D4EE85CA9FC59E3409D41CAF7;
+struct KeyCollection_tC78C079422A1A521923655A578A8FA3FEC378771;
+struct LinkedPool_1_t0E54C6D87FD8F8066272F93B57A3AD3F3A9A5CAB;
+struct LinkedPool_1_t0BCAB7176A316A4F6CF9A4A45C9FEA349CD9B13E;
+struct List_1_t58F89DEDCD7DABB0CFB009AAD9C0CFE061592252;
+struct List_1_tB0C796BACCE72002824004B31D3AFE084C3BFC75;
+struct List_1_tF1EFB2D4EEFB1C2C4A0893126CE861999E031AEF;
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D;
+struct List_1_t9A2E2984B23260AECDFA90CEB1F2887075FA4DF3;
+struct List_1_tCFCD970A7548BC894D178194E5028E3E294AF3B9;
+struct SmallRegistrationList_1_t9EDBEA3777BFA67BCBEF81995A46114F66307023;
+struct UnityAction_1_tF96B0EA61E25133CB537E4BDE3C90EF3387FF7E5;
+struct UnityAction_1_t004E838882A666E66702D0EC5DEA62C3733839C4;
+struct UnityAction_1_t9C30BCD020745BF400CBACF22C6F34ADBA2DDA6A;
+struct UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B;
+struct UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E;
+struct UnityEvent_1_tEC38375A3667634400B758463CD6936646CE1ED8;
+struct UnityEvent_1_tE847E7CEE2FFE0AFBB1D8E8F6D62843F7AF62E40;
+struct UnityEvent_1_t3CE03B42D5873C0C0E0692BEE72E1E6D5399F205;
+struct UnityEvent_1_t8C99CC340A51BB1718EAC4102D4F90EE78F667F8;
+struct UnityEvent_1_t6653C165067CA012C0771D17D5AF3506C58F446B;
+struct UnityObjectReferenceCache_2_tE99191D5351A0E7FAC9799B6A790D4532F56BDC1;
+struct ValueCollection_tA250E7D856E5178DDAACCBBCBBA2BC8EBC5A2EE1;
+struct EntryU5BU5D_t7ED48D7F5F895684C377F90C33DDD1E0CCACDE61;
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+struct LiquidRecipeU5BU5D_t95998BF2038C2C0D8BB75258B461B1B3DA6689E2;
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
+struct SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C;
+struct Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C;
+struct ActivateEvent_tA1D392B588AC99958CB847AE6911DC5131BCFB43;
+struct ActivateEventArgs_tAC81C18EA24D76411EE5A5D61523A551CCB46C3E;
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354;
+struct AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299;
+struct BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9;
+struct BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533;
+struct CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B;
+struct CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A;
+struct Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76;
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3;
+struct DeactivateEvent_tFE44262C3D8377F947FD46D4561BB9DAC7E0785D;
+struct DeactivateEventArgs_t7AE1163C39B5B95A4501EC961D8D643C369774D0;
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+struct FocusEnterEvent_tF5369B418FFFBE1C6FDE6EBDDD8B9E412A32CD90;
+struct FocusExitEvent_tFAE8003B7B5A47FB4D9C5BB14D7A3273AF8931AE;
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F;
+struct HoverEnterEvent_t2BDBCA14FF94DA18C9AC12B43297F6C1641788AB;
+struct HoverExitEvent_t256704BC79FE0AA61EB2DE3FDDF43A1FC97F5832;
+struct IXRAimAssist_t6F48E543FC58FB68B147F70D086492B00FDA315D;
+struct IXRInteractable_t094DA697CF40A061C2820FDE5B5838D08D7E9609;
+struct IXRInteractionGroup_tE179A88275A6C646BAC9BF131BDE92552FC664C0;
+struct IXRInteractor_tD834ADD95D200FFEC6473A23E515DCD02B33CF97;
+struct IXRSelectInteractor_tF89F25345282BDE348CC5A11BBACE44810BD29CC;
+struct InvokableCallList_t309E1C8C7CE885A0D2F98C84CEA77A8935688382;
+struct LiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147;
+struct LiquidRecipe_tF0CF4BB7A9361ABE25FE752E866A7D38F7F41235;
+struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3;
+struct MethodInfo_t;
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71;
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
+struct ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1;
+struct PersistentCallGroup_tB826EDF15DC80F71BCBCD8E410FD959A04C33F25;
+struct PourPointDetector_t4E93987F4B72173B4C91ED991384A108520A2543;
+struct Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF;
+struct Rigidbody_t268697F5A994213ED97393309870968BC1C7393C;
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A;
+struct SelectEnterEvent_tBA2614C8C25D8794D5804C4F66195D74E64FC5D0;
+struct SelectEnterEventArgs_t9220B1E6A9BB5A847C0476949ACE0182430BB938;
+struct SelectExitEvent_t15DC0A39F9657BA9E6BAE6250D8D64C9671201F6;
+struct SelectExitEventArgs_t56125CE0360D37AC0B50EB6066B5AB5957EF559A;
+struct String_t;
+struct TeleportationMonitor_tC9AB34520A1A0D6D2F18DD2067601DE1405C72C6;
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1;
+struct UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E;
+struct VRDoor_t91DD47B2FC9FF7B82CA0763F4BC146EE7CA3DF0D;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4;
+struct XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B;
+struct XRInteractionManager_t93C7F7F0CFEAD83E1A70F92D05B0E663483746CD;
+
+IL2CPP_EXTERN_C RuntimeClass* ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* UnityAction_1_t004E838882A666E66702D0EC5DEA62C3733839C4_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* UnityAction_1_tF96B0EA61E25133CB537E4BDE3C90EF3387FF7E5_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____12886BBBF9BD7D55076DE09BCD784539865D9F6D990443E21846E04C0E288346_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____7AB6DCB4C2CEF4A9113CA0BCCB787FEDC966C8A8D05620B32316EADEB9B89D87_FieldInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral1C73C06A36A15C6B4D0FA10706B33048E44AA126;
+IL2CPP_EXTERN_C String_t* _stringLiteral32189949CB1CA4A6EBB1A643EBE2DB69713D5407;
+IL2CPP_EXTERN_C String_t* _stringLiteral46580D65357E6BC22728934BD6BC047227EFE0E6;
+IL2CPP_EXTERN_C String_t* _stringLiteral4DDC443C104C995C485AECF4EF17C8D99FB5BDC1;
+IL2CPP_EXTERN_C String_t* _stringLiteral7DC82C6D177B80817463EB5AC92B29AB72FDC6CB;
+IL2CPP_EXTERN_C String_t* _stringLiteralA46B7E83978907BF371D4FD270BC35CC71014C5E;
+IL2CPP_EXTERN_C String_t* _stringLiteralEA35FBBF2A0FD10C87C2413DE4D4ACFD25E8E46B;
+IL2CPP_EXTERN_C const RuntimeMethod* BeakerWaterPourer_OnActivated_mF213A64722EB40FAE233CB216F171F0C94615529_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* BeakerWaterPourer_OnDeactivated_m76ADB1BA5360A0415CE02F9199061BF14BCD9D54_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* BeakerWaterPourer_OnGrabbed_mD752EA6550D287FF4651BF453E9BE82561E930B0_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* BeakerWaterPourer_OnReleased_m9DDDBF90128507725ED23CE99C68D82B9008D91F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponentInParent_TisBeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9_mFC6098CB63EB5C58844B95099FDCF362094F65EB_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponentInParent_TisBeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533_m9CF3DCC81C4519AA62BDB09BD4054C4D279C955F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisLiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147_m318738E2A66370BAD9E522FC275DDCEEFEF53630_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisXRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B_m49377F1D0DBAB9BDC59DFC6851E9A5D687717C14_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Add_m787336866CB5447623BBE9C53570F28C3DA2D38B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Clear_m54832F1CB51F8F166CFA4980C219B03507F8437E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_ContainsKey_m1A27BC9CF50D35530441CEA168D31238D61AD3DF_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_m3B9D7D2783B71FBCFA8E7A4FCD0DC1D832AF15ED_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_get_Item_m10492B8BDAD4A67A649123E4D6A966788F5934EC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_set_Item_m14CD98262463C5CFD081DE1CF30325E54465CD3A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_Dispose_m225F63B913DFBF319EE049407E62F22CDD0BB937_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_MoveNext_mDF6DEE953A6C3EC2ED1A9C69E961E91BDD1BADC6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_get_Current_mDB78A7AD8308D25FF9A2427C8925BBC29AB2039C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_GetEnumerator_m4E0699015C1E04E1D9F22064C38E156AF91C591F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Count_m62641A9E33A58AC8C06B227BE547381618E47E3F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnityEvent_1_AddListener_m3579083CD0ADF36A2123FD575E43FCA2FE376854_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnityEvent_1_AddListener_mAE71681FB0832FD7DBA813E5ADDBA574EA32EED2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnityEvent_1_AddListener_mB662756036996A6B6F83F6492CE9E26797AF9602_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnityEvent_1_AddListener_mEF66295E608214778EDCF6A989C6645463CAF0E1_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnityEvent_1_RemoveListener_m1008B118B379B498B23E13BB88779719C22EB9EB_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnityEvent_1_RemoveListener_m4353C3D43531002B6FBE7556246DB0A261672F9B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnityEvent_1_RemoveListener_m4859FC160556C5E6D4AB6130DA291861EE9C9709_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnityEvent_1_RemoveListener_m5DE60F5A47ACA95CDCF0620441AF3B22B69A8F7D_RuntimeMethod_var;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct U3CModuleU3E_tBB65183F1134474D09FF49B95625D25472B9BA8B 
+{
+};
+struct Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
+	EntryU5BU5D_t7ED48D7F5F895684C377F90C33DDD1E0CCACDE61* ____entries;
+	int32_t ____count;
+	int32_t ____freeList;
+	int32_t ____freeCount;
+	int32_t ____version;
+	RuntimeObject* ____comparer;
+	KeyCollection_tC78C079422A1A521923655A578A8FA3FEC378771* ____keys;
+	ValueCollection_tA250E7D856E5178DDAACCBBCBBA2BC8EBC5A2EE1* ____values;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tF1EFB2D4EEFB1C2C4A0893126CE861999E031AEF  : public RuntimeObject
+{
+	LiquidRecipeU5BU5D_t95998BF2038C2C0D8BB75258B461B1B3DA6689E2* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D  : public RuntimeObject
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA  : public RuntimeObject
+{
+};
+struct BaseInteractionEventArgs_t8B38B6C63C6C9EA4BD179EF5FD40106872B82D7E  : public RuntimeObject
+{
+	RuntimeObject* ___U3CinteractorObjectU3Ek__BackingField;
+	RuntimeObject* ___U3CinteractableObjectU3Ek__BackingField;
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct UnityEventBase_t4968A4C72559F35C0923E4BD9C042C3A842E1DB8  : public RuntimeObject
+{
+	InvokableCallList_t309E1C8C7CE885A0D2F98C84CEA77A8935688382* ___m_Calls;
+	PersistentCallGroup_tB826EDF15DC80F71BCBCD8E410FD959A04C33F25* ___m_PersistentCalls;
+	bool ___m_CallsDirty;
+};
+struct UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct Enumerator_t3E022F850B09BC9BF254641D06393A70A36F86B1 
+{
+	List_1_tF1EFB2D4EEFB1C2C4A0893126CE861999E031AEF* ____list;
+	int32_t ____index;
+	int32_t ____version;
+	LiquidRecipe_tF0CF4BB7A9361ABE25FE752E866A7D38F7F41235* ____current;
+};
+struct Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A 
+{
+	List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* ____list;
+	int32_t ____index;
+	int32_t ____version;
+	RuntimeObject* ____current;
+};
+struct UnityEvent_1_tEC38375A3667634400B758463CD6936646CE1ED8  : public UnityEventBase_t4968A4C72559F35C0923E4BD9C042C3A842E1DB8
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___m_InvokeArray;
+};
+struct UnityEvent_1_tE847E7CEE2FFE0AFBB1D8E8F6D62843F7AF62E40  : public UnityEventBase_t4968A4C72559F35C0923E4BD9C042C3A842E1DB8
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___m_InvokeArray;
+};
+struct UnityEvent_1_t8C99CC340A51BB1718EAC4102D4F90EE78F667F8  : public UnityEventBase_t4968A4C72559F35C0923E4BD9C042C3A842E1DB8
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___m_InvokeArray;
+};
+struct UnityEvent_1_t6653C165067CA012C0771D17D5AF3506C58F446B  : public UnityEventBase_t4968A4C72559F35C0923E4BD9C042C3A842E1DB8
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___m_InvokeArray;
+};
+struct ValueTuple_2_t973F7AB0EF5DD3619E518A966941F10D8098F52D 
+{
+	int32_t ___Item1;
+	int32_t ___Item2;
+};
+struct ActivateEventArgs_tAC81C18EA24D76411EE5A5D61523A551CCB46C3E  : public BaseInteractionEventArgs_t8B38B6C63C6C9EA4BD179EF5FD40106872B82D7E
+{
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3 
+{
+	uint8_t ___m_value;
+};
+struct Color_tD001788D726C3A7F1379BEED0260B9591F440C1F 
+{
+	float ___r;
+	float ___g;
+	float ___b;
+	float ___a;
+};
+struct DeactivateEventArgs_t7AE1163C39B5B95A4501EC961D8D643C369774D0  : public BaseInteractionEventArgs_t8B38B6C63C6C9EA4BD179EF5FD40106872B82D7E
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct InteractionLayerMask_t3B3480A4A5E1E0C43314C0D2CEB3BB39175E1FD4 
+{
+	uint32_t ___m_Bits;
+	int32_t ___m_Mask;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct SelectEnterEventArgs_t9220B1E6A9BB5A847C0476949ACE0182430BB938  : public BaseInteractionEventArgs_t8B38B6C63C6C9EA4BD179EF5FD40106872B82D7E
+{
+	XRInteractionManager_t93C7F7F0CFEAD83E1A70F92D05B0E663483746CD* ___U3CmanagerU3Ek__BackingField;
+};
+struct SelectExitEventArgs_t56125CE0360D37AC0B50EB6066B5AB5957EF559A  : public BaseInteractionEventArgs_t8B38B6C63C6C9EA4BD179EF5FD40106872B82D7E
+{
+	XRInteractionManager_t93C7F7F0CFEAD83E1A70F92D05B0E663483746CD* ___U3CmanagerU3Ek__BackingField;
+	bool ___U3CisCanceledU3Ek__BackingField;
+};
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
+{
+	float ___m_value;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D112_t338F22B6F3CC67FDBAE2DB73218458D355AA2089 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D112_t338F22B6F3CC67FDBAE2DB73218458D355AA2089__padding[112];
+	};
+};
+#pragma pack(pop, tp)
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D238_tE4F4C36A5CF94DFBAEE45DDCFAD37AE99C3B58B0 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D238_tE4F4C36A5CF94DFBAEE45DDCFAD37AE99C3B58B0__padding[238];
+	};
+};
+#pragma pack(pop, tp)
+struct MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E 
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___FilePathsData;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	bool ___IsEditorOnly;
+};
+struct MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke
+{
+	Il2CppSafeArray* ___FilePathsData;
+	Il2CppSafeArray* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	int32_t ___IsEditorOnly;
+};
+struct MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com
+{
+	Il2CppSafeArray* ___FilePathsData;
+	Il2CppSafeArray* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	int32_t ___IsEditorOnly;
+};
+struct ActivateEvent_tA1D392B588AC99958CB847AE6911DC5131BCFB43  : public UnityEvent_1_tEC38375A3667634400B758463CD6936646CE1ED8
+{
+};
+struct DeactivateEvent_tFE44262C3D8377F947FD46D4561BB9DAC7E0785D  : public UnityEvent_1_tE847E7CEE2FFE0AFBB1D8E8F6D62843F7AF62E40
+{
+};
+struct Delegate_t  : public RuntimeObject
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	RuntimeObject* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	bool ___method_is_virtual;
+};
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct InteractableFarAttachMode_tBEAC1C5CACAB52E0187607733222A3BB64094BF9 
+{
+	int32_t ___value__;
+};
+struct InteractableFocusMode_tD8F528B65B8FA0E9C71F8A7BCABD7F99BA5982CB 
+{
+	int32_t ___value__;
+};
+struct InteractableSelectMode_tEEBF3D8EB75149E3417BDA4C0BC6A1C27BB25AC7 
+{
+	int32_t ___value__;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___position;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___rotation;
+};
+struct ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD 
+{
+	intptr_t ___m_Ptr;
+};
+struct RigidbodyInterpolation_tE2BE80352B0D72DB26B81EFD5A0845DEFEE994F8 
+{
+	int32_t ___value__;
+};
+struct RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 
+{
+	intptr_t ___value;
+};
+struct SelectEnterEvent_tBA2614C8C25D8794D5804C4F66195D74E64FC5D0  : public UnityEvent_1_t8C99CC340A51BB1718EAC4102D4F90EE78F667F8
+{
+};
+struct SelectExitEvent_t15DC0A39F9657BA9E6BAE6250D8D64C9671201F6  : public UnityEvent_1_t6653C165067CA012C0771D17D5AF3506C58F446B
+{
+};
+struct DistanceCalculationMode_tE85298033372A2D44BB92F8728EA55B845089383 
+{
+	int32_t ___value__;
+};
+struct MovementType_t697AC887A071F65C3F1D4575879BE6A7E419CCCF 
+{
+	int32_t ___value__;
+};
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct MulticastDelegate_t  : public Delegate_t
+{
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates;
+};
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates;
+};
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates;
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_pinvoke : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_com : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+};
+struct UnityAction_1_tF96B0EA61E25133CB537E4BDE3C90EF3387FF7E5  : public MulticastDelegate_t
+{
+};
+struct UnityAction_1_t004E838882A666E66702D0EC5DEA62C3733839C4  : public MulticastDelegate_t
+{
+};
+struct UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B  : public MulticastDelegate_t
+{
+};
+struct UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E  : public MulticastDelegate_t
+{
+};
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct LiquidRecipe_tF0CF4BB7A9361ABE25FE752E866A7D38F7F41235  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+	String_t* ___liquidA;
+	String_t* ___liquidB;
+	String_t* ___resultLiquidName;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___resultColor;
+};
+struct ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct AudioBehaviour_t2DC0BEF7B020C952F3D2DA5AAAC88501C7EEB941  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+};
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___m_CancellationTokenSource;
+};
+struct AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299  : public AudioBehaviour_t2DC0BEF7B020C952F3D2DA5AAAC88501C7EEB941
+{
+};
+struct BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___liquid;
+	Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* ___liquidRenderer;
+	float ___maxVolume;
+	float ___currentVolume;
+	float ___maxLiquidScaleY;
+	List_1_tF1EFB2D4EEFB1C2C4A0893126CE861999E031AEF* ___recipes;
+	Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* ___liquidContents;
+	String_t* ___currentLiquidName;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___currentLiquidColor;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___baseScale;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___initialLocalPosition;
+};
+struct BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	String_t* ___liquidName;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___liquidColor;
+	float ___pourRate;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___liquid;
+	Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* ___liquidRenderer;
+	float ___maxVolume;
+	float ___currentVolume;
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___pourEffect;
+	AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* ___pourAudio;
+	XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B* ___grabInteractable;
+	BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* ___currentTarget;
+	bool ___isGrabbed;
+	bool ___isPouringButtonHeld;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___fullScale;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___initialLocalPosition;
+};
+struct LiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* ___beakerReceiver;
+};
+struct PourPointDetector_t4E93987F4B72173B4C91ED991384A108520A2543  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* ___pourer;
+};
+struct VRDoor_t91DD47B2FC9FF7B82CA0763F4BC146EE7CA3DF0D  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___doorPivot;
+	float ___openAngle;
+	float ___closeAngle;
+	float ___speed;
+	bool ___isOpen;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___closedRotation;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___openedRotation;
+};
+struct XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	Action_1_tB8CA4FD5AE31D22DB74D262F9D03ACFA1C0B2CA8* ___registered;
+	Action_1_tCB862C932EAF49C2968D3AD96CEDF6D2DFED41F0* ___unregistered;
+	Func_3_t3C59F9322C032EF2EC419F9538F86DFC0F4B1421* ___U3CgetDistanceOverrideU3Ek__BackingField;
+	XRInteractionManager_t93C7F7F0CFEAD83E1A70F92D05B0E663483746CD* ___m_InteractionManager;
+	List_1_t58F89DEDCD7DABB0CFB009AAD9C0CFE061592252* ___m_Colliders;
+	InteractionLayerMask_t3B3480A4A5E1E0C43314C0D2CEB3BB39175E1FD4 ___m_InteractionLayers;
+	int32_t ___m_DistanceCalculationMode;
+	int32_t ___m_SelectMode;
+	int32_t ___m_FocusMode;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_CustomReticle;
+	bool ___m_AllowGazeInteraction;
+	bool ___m_AllowGazeSelect;
+	bool ___m_OverrideGazeTimeToSelect;
+	float ___m_GazeTimeToSelect;
+	bool ___m_OverrideTimeToAutoDeselectGaze;
+	float ___m_TimeToAutoDeselectGaze;
+	bool ___m_AllowGazeAssistance;
+	HoverEnterEvent_t2BDBCA14FF94DA18C9AC12B43297F6C1641788AB* ___m_FirstHoverEntered;
+	HoverExitEvent_t256704BC79FE0AA61EB2DE3FDDF43A1FC97F5832* ___m_LastHoverExited;
+	HoverEnterEvent_t2BDBCA14FF94DA18C9AC12B43297F6C1641788AB* ___m_HoverEntered;
+	HoverExitEvent_t256704BC79FE0AA61EB2DE3FDDF43A1FC97F5832* ___m_HoverExited;
+	SelectEnterEvent_tBA2614C8C25D8794D5804C4F66195D74E64FC5D0* ___m_FirstSelectEntered;
+	SelectExitEvent_t15DC0A39F9657BA9E6BAE6250D8D64C9671201F6* ___m_LastSelectExited;
+	SelectEnterEvent_tBA2614C8C25D8794D5804C4F66195D74E64FC5D0* ___m_SelectEntered;
+	SelectExitEvent_t15DC0A39F9657BA9E6BAE6250D8D64C9671201F6* ___m_SelectExited;
+	FocusEnterEvent_tF5369B418FFFBE1C6FDE6EBDDD8B9E412A32CD90* ___m_FirstFocusEntered;
+	FocusExitEvent_tFAE8003B7B5A47FB4D9C5BB14D7A3273AF8931AE* ___m_LastFocusExited;
+	FocusEnterEvent_tF5369B418FFFBE1C6FDE6EBDDD8B9E412A32CD90* ___m_FocusEntered;
+	FocusExitEvent_tFAE8003B7B5A47FB4D9C5BB14D7A3273AF8931AE* ___m_FocusExited;
+	ActivateEvent_tA1D392B588AC99958CB847AE6911DC5131BCFB43* ___m_Activated;
+	DeactivateEvent_tFE44262C3D8377F947FD46D4561BB9DAC7E0785D* ___m_Deactivated;
+	HashSetList_1_tCF3541C1916DB23E3E8D3E2D2C675B59FE3ACBAF* ___m_InteractorsHovering;
+	bool ___U3CisHoveredU3Ek__BackingField;
+	HashSetList_1_t85FA4F6EDCA9A84D235398F53ED390EE2CE4DC98* ___m_InteractorsSelecting;
+	RuntimeObject* ___U3CfirstInteractorSelectingU3Ek__BackingField;
+	bool ___U3CisSelectedU3Ek__BackingField;
+	HashSetList_1_tCE34B4C28F58D67E795B058A35AD8A457BFB1175* ___m_InteractionGroupsFocusing;
+	RuntimeObject* ___U3CfirstInteractionGroupFocusingU3Ek__BackingField;
+	bool ___U3CisFocusedU3Ek__BackingField;
+	List_1_t9A2E2984B23260AECDFA90CEB1F2887075FA4DF3* ___m_StartingHoverFilters;
+	ExposedRegistrationList_1_t5A8F910702E4299554291FBA6E5E87D64C1EAE66* ___m_HoverFilters;
+	List_1_t9A2E2984B23260AECDFA90CEB1F2887075FA4DF3* ___m_StartingSelectFilters;
+	ExposedRegistrationList_1_t049303BDFCFEC5779F414D57C6B8C379C73E1D0F* ___m_SelectFilters;
+	List_1_t9A2E2984B23260AECDFA90CEB1F2887075FA4DF3* ___m_StartingInteractionStrengthFilters;
+	ExposedRegistrationList_1_t813417BD96B66B051D5AE2B9485DDCEFD7D93505* ___m_InteractionStrengthFilters;
+	bool ___m_AutoFindParentInteractableInHierarchy;
+	Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___m_ParentInteractableObject;
+	UnityObjectReferenceCache_2_tE99191D5351A0E7FAC9799B6A790D4532F56BDC1* ___m_ParentInteractableObjectReference;
+	BindableVariable_1_tAB8C2D23769D801C8E39D4AA927DD23AF0E6816C* ___m_LargestInteractionStrength;
+	bool ___m_ClearedLargestInteractionStrength;
+	Dictionary_2_t9B20C3EBA931E014FB6496226DAB71B59F7CC4EC* ___m_AttachPoseOnSelect;
+	Dictionary_2_t9B20C3EBA931E014FB6496226DAB71B59F7CC4EC* ___m_LocalAttachPoseOnSelect;
+	Dictionary_2_t2FB52A1C9A5EF3BE7F06D41CF41259B9A0296ABC* ___m_ReticleCache;
+	HashSetList_1_tC0FA4922B36F37C46BA57A5B55C8B0A1FF78D9A2* ___m_VariableSelectInteractors;
+	Dictionary_2_t1A8FC8C012681D4B964E7A8A383FD3E718078AE9* ___m_InteractionStrengths;
+	XRInteractionManager_t93C7F7F0CFEAD83E1A70F92D05B0E663483746CD* ___m_RegisteredInteractionManager;
+	Action_1_tC8883CC83770BCBFCC1CAD1EFA99C647143569DC* ___m_RegisterWithInteractionManager;
+};
+struct XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B  : public XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4
+{
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_AttachTransform;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_SecondaryAttachTransform;
+	bool ___m_UseDynamicAttach;
+	bool ___m_MatchAttachPosition;
+	bool ___m_MatchAttachRotation;
+	bool ___m_SnapToColliderVolume;
+	bool ___m_ReinitializeDynamicAttachEverySingleGrab;
+	float ___m_AttachEaseInTime;
+	int32_t ___m_MovementType;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_PredictedVisualsTransform;
+	float ___m_VelocityDamping;
+	float ___m_VelocityScale;
+	float ___m_AngularVelocityDamping;
+	float ___m_AngularVelocityScale;
+	bool ___m_TrackPosition;
+	bool ___m_SmoothPosition;
+	float ___m_SmoothPositionAmount;
+	float ___m_TightenPosition;
+	bool ___m_TrackRotation;
+	bool ___m_SmoothRotation;
+	float ___m_SmoothRotationAmount;
+	float ___m_TightenRotation;
+	bool ___m_TrackScale;
+	bool ___m_SmoothScale;
+	float ___m_SmoothScaleAmount;
+	float ___m_TightenScale;
+	bool ___m_ThrowOnDetach;
+	float ___m_ThrowSmoothingDuration;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___m_ThrowSmoothingCurve;
+	float ___m_ThrowVelocityScale;
+	float ___m_ThrowAngularVelocityScale;
+	bool ___m_ForceGravityOnDetach;
+	bool ___m_RetainTransformParent;
+	List_1_tCFCD970A7548BC894D178194E5028E3E294AF3B9* ___m_StartingSingleGrabTransformers;
+	List_1_tCFCD970A7548BC894D178194E5028E3E294AF3B9* ___m_StartingMultipleGrabTransformers;
+	bool ___m_AddDefaultGrabTransformers;
+	int32_t ___m_FarAttachMode;
+	bool ___m_LimitLinearVelocity;
+	bool ___m_LimitAngularVelocity;
+	float ___m_MaxLinearVelocityDelta;
+	float ___m_MaxAngularVelocityDelta;
+	bool ___U3CallowVisualAttachTransformU3Ek__BackingField;
+	SmallRegistrationList_1_t9EDBEA3777BFA67BCBEF81995A46114F66307023* ___m_SingleGrabTransformers;
+	SmallRegistrationList_1_t9EDBEA3777BFA67BCBEF81995A46114F66307023* ___m_MultipleGrabTransformers;
+	List_1_tB0C796BACCE72002824004B31D3AFE084C3BFC75* ___m_GrabTransformersAddedWhenGrabbed;
+	bool ___m_GrabCountChanged;
+	ValueTuple_2_t973F7AB0EF5DD3619E518A966941F10D8098F52D ___m_GrabCountBeforeAndAfterChange;
+	bool ___m_IsProcessingGrabTransformers;
+	int32_t ___m_DropTransformersCount;
+	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 ___m_TargetPose;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_TargetLocalScale;
+	bool ___m_IsTargetPoseDirty;
+	bool ___m_IsTargetLocalScaleDirty;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_Transform;
+	float ___m_CurrentAttachEaseTime;
+	int32_t ___m_CurrentMovementType;
+	bool ___m_DetachInLateUpdate;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_DetachLinearVelocity;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_DetachAngularVelocity;
+	int32_t ___m_ThrowSmoothingCurrentFrame;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___m_ThrowSmoothingFrameTimes;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___m_ThrowSmoothingLinearVelocityFrames;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___m_ThrowSmoothingAngularVelocityFrames;
+	bool ___m_ThrowSmoothingFirstUpdate;
+	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 ___m_LastThrowReferencePose;
+	RuntimeObject* ___m_ThrowAssist;
+	Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* ___m_Rigidbody;
+	bool ___m_RigidbodyColliding;
+	bool ___m_RigidbodySetupActive;
+	bool ___m_WasKinematic;
+	bool ___m_UsedGravity;
+	int32_t ___m_InterpolationOnGrab;
+	float ___m_LinearDampingOnGrab;
+	float ___m_AngularDampingOnGrab;
+	int32_t ___m_LastFixedFrame;
+	float ___m_LastFixedDynamicTime;
+	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 ___m_InitialVisualsTransformLocalPose;
+	bool ___m_InitialVisualsTransformLocalPoseIsIdentity;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_InitialVisualsTransformLocalScale;
+	bool ___m_IgnoringCharacterCollision;
+	bool ___m_StopIgnoringCollisionInLateUpdate;
+	CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* ___m_SelectingCharacterController;
+	HashSet_1_t91EA27B234497F73858A13093DC591352DFD339A* ___m_SelectingCharacterInteractors;
+	List_1_t58F89DEDCD7DABB0CFB009AAD9C0CFE061592252* ___m_RigidbodyColliders;
+	HashSet_1_t109CCE87260348881F7ED50EEE3FFD003542DC8B* ___m_CollidersThatAllowedCharacterCollision;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_OriginalSceneParent;
+	TeleportationMonitor_tC9AB34520A1A0D6D2F18DD2067601DE1405C72C6* ___m_TeleportationMonitor;
+	Dictionary_2_tF1266609C0E9EDEC0BE227973F4B2C73474967DD* ___m_DynamicAttachTransforms;
+	Dictionary_2_tF1266609C0E9EDEC0BE227973F4B2C73474967DD* ___m_VisualAttachTransforms;
+};
+struct List_1_tF1EFB2D4EEFB1C2C4A0893126CE861999E031AEF_StaticFields
+{
+	LiquidRecipeU5BU5D_t95998BF2038C2C0D8BB75258B461B1B3DA6689E2* ___s_emptyArray;
+};
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D_StaticFields
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___s_emptyArray;
+};
+struct U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA_StaticFields
+{
+	__StaticArrayInitTypeSizeU3D238_tE4F4C36A5CF94DFBAEE45DDCFAD37AE99C3B58B0 ___12886BBBF9BD7D55076DE09BCD784539865D9F6D990443E21846E04C0E288346;
+	__StaticArrayInitTypeSizeU3D112_t338F22B6F3CC67FDBAE2DB73218458D355AA2089 ___7AB6DCB4C2CEF4A9113CA0BCCB787FEDC966C8A8D05620B32316EADEB9B89D87;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct IntPtr_t_StaticFields
+{
+	intptr_t ___Zero;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields
+{
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___identityQuaternion;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___zeroVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___oneVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___upVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___downVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___leftVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___rightVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___forwardVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___backVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___positiveInfinityVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___negativeInfinityVector;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
+{
+	int32_t ___OffsetOfInstanceIDInCPlusPlusObject;
+};
+struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3_StaticFields
+{
+	int32_t ___k_ColorId;
+	int32_t ___k_MainTexId;
+};
+struct XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4_StaticFields
+{
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___s_ProcessInteractionStrengthMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___s_ProcessInteractionStrengthEventMarker;
+};
+struct XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B_StaticFields
+{
+	LinkedPool_1_t0E54C6D87FD8F8066272F93B57A3AD3F3A9A5CAB* ___s_DropEventArgs;
+	LinkedPool_1_t0BCAB7176A316A4F6CF9A4A45C9FEA349CD9B13E* ___s_DynamicAttachTransformPool;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___s_ProcessGrabTransformersMarker;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031  : public RuntimeArray
+{
+	ALIGN_FIELD (8) uint8_t m_Items[1];
+
+	inline uint8_t GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, uint8_t value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline uint8_t GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, uint8_t value)
+	{
+		m_Items[index] = value;
+	}
+};
+
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_ContainsKey_m5A4D75103E82F4CF2703F01E9E38363EAE2F8851_gshared (Dictionary_2_t1E85CF9786F2C7C796C8CC2EB86ADA13A263ECAB* __this, RuntimeObject* ___0_key, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Dictionary_2_get_Item_m592530FB0319E03D62CA02B0349798F60BC09A31_gshared (Dictionary_2_t1E85CF9786F2C7C796C8CC2EB86ADA13A263ECAB* __this, RuntimeObject* ___0_key, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_set_Item_mB3364B977072656B662C984B4F7E39394C341B2A_gshared (Dictionary_2_t1E85CF9786F2C7C796C8CC2EB86ADA13A263ECAB* __this, RuntimeObject* ___0_key, float ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_Add_mD455094771BC3694A38416DA70E16A5B6A7E510D_gshared (Dictionary_2_t1E85CF9786F2C7C796C8CC2EB86ADA13A263ECAB* __this, RuntimeObject* ___0_key, float ___1_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A List_1_GetEnumerator_mD8294A7FA2BEB1929487127D476F8EC1CDC23BFC_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator_Dispose_mD9DC3E3C3697830A4823047AB29A77DBBB5ED419_gshared (Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_gshared_inline (Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_mE921CC8F29FBBDE7CC3209A0ED0D921D58D00BCB_gshared (Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_Clear_m97AA589FB0CCE1240A0C9F7F7C32573B94FD2592_gshared (Dictionary_2_t1E85CF9786F2C7C796C8CC2EB86ADA13A263ECAB* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_m7090A0C6890D4FE1C83844A6616D8E9A5AEC802C_gshared (Dictionary_2_t1E85CF9786F2C7C796C8CC2EB86ADA13A263ECAB* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityAction_1__ctor_m0C2FC6B483B474AE9596A43EBA7FF6E85503A92A_gshared (UnityAction_1_t9C30BCD020745BF400CBACF22C6F34ADBA2DDA6A* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEvent_1_AddListener_m055233246714700E4BDAA62635BC0AA49E8165CC_gshared (UnityEvent_1_t3CE03B42D5873C0C0E0692BEE72E1E6D5399F205* __this, UnityAction_1_t9C30BCD020745BF400CBACF22C6F34ADBA2DDA6A* ___0_call, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEvent_1_RemoveListener_m904FA6BDD0D33FDF8650EF816FF5C131867E693E_gshared (UnityEvent_1_t3CE03B42D5873C0C0E0692BEE72E1E6D5399F205* __this, UnityAction_1_t9C30BCD020745BF400CBACF22C6F34ADBA2DDA6A* ___0_call, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Component_GetComponentInParent_TisRuntimeObject_m6746D6BB99912B1B509746C993906492F86CD119_gshared (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline (float ___0_value, float ___1_min, float ___2_max, const RuntimeMethod* method) ;
+inline bool Dictionary_2_ContainsKey_m1A27BC9CF50D35530441CEA168D31238D61AD3DF (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* __this, String_t* ___0_key, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9*, String_t*, const RuntimeMethod*))Dictionary_2_ContainsKey_m5A4D75103E82F4CF2703F01E9E38363EAE2F8851_gshared)(__this, ___0_key, method);
+}
+inline float Dictionary_2_get_Item_m10492B8BDAD4A67A649123E4D6A966788F5934EC (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* __this, String_t* ___0_key, const RuntimeMethod* method)
+{
+	return ((  float (*) (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9*, String_t*, const RuntimeMethod*))Dictionary_2_get_Item_m592530FB0319E03D62CA02B0349798F60BC09A31_gshared)(__this, ___0_key, method);
+}
+inline void Dictionary_2_set_Item_m14CD98262463C5CFD081DE1CF30325E54465CD3A (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* __this, String_t* ___0_key, float ___1_value, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9*, String_t*, float, const RuntimeMethod*))Dictionary_2_set_Item_mB3364B977072656B662C984B4F7E39394C341B2A_gshared)(__this, ___0_key, ___1_value, method);
+}
+inline void Dictionary_2_Add_m787336866CB5447623BBE9C53570F28C3DA2D38B (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* __this, String_t* ___0_key, float ___1_value, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9*, String_t*, float, const RuntimeMethod*))Dictionary_2_Add_mD455094771BC3694A38416DA70E16A5B6A7E510D_gshared)(__this, ___0_key, ___1_value, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerReceiver_CalculateBlendedVisual_m5727D921BB83B1509816E312ED879A35991A2E14 (BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_incomingColor, float ___1_amount, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerReceiver_CheckForRecipes_mD6198D594A78141A6C09EA8D71C930CA5F642DE1 (BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerReceiver_UpdateLiquidVisual_m52D8165BCD96454DF6A6B27DBA123664A0BFC0B0 (BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987 (String_t* ___0_format, RuntimeObject* ___1_arg0, RuntimeObject* ___2_arg1, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_Lerp_mE79F87889843ECDC188E4CB5B5E1F1B2256E5EBE_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_a, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_b, float ___2_t, const RuntimeMethod* method) ;
+inline int32_t List_1_get_Count_m62641A9E33A58AC8C06B227BE547381618E47E3F_inline (List_1_tF1EFB2D4EEFB1C2C4A0893126CE861999E031AEF* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_tF1EFB2D4EEFB1C2C4A0893126CE861999E031AEF*, const RuntimeMethod*))List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline)(__this, method);
+}
+inline Enumerator_t3E022F850B09BC9BF254641D06393A70A36F86B1 List_1_GetEnumerator_m4E0699015C1E04E1D9F22064C38E156AF91C591F (List_1_tF1EFB2D4EEFB1C2C4A0893126CE861999E031AEF* __this, const RuntimeMethod* method)
+{
+	return ((  Enumerator_t3E022F850B09BC9BF254641D06393A70A36F86B1 (*) (List_1_tF1EFB2D4EEFB1C2C4A0893126CE861999E031AEF*, const RuntimeMethod*))List_1_GetEnumerator_mD8294A7FA2BEB1929487127D476F8EC1CDC23BFC_gshared)(__this, method);
+}
+inline void Enumerator_Dispose_m225F63B913DFBF319EE049407E62F22CDD0BB937 (Enumerator_t3E022F850B09BC9BF254641D06393A70A36F86B1* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Enumerator_t3E022F850B09BC9BF254641D06393A70A36F86B1*, const RuntimeMethod*))Enumerator_Dispose_mD9DC3E3C3697830A4823047AB29A77DBBB5ED419_gshared)(__this, method);
+}
+inline LiquidRecipe_tF0CF4BB7A9361ABE25FE752E866A7D38F7F41235* Enumerator_get_Current_mDB78A7AD8308D25FF9A2427C8925BBC29AB2039C_inline (Enumerator_t3E022F850B09BC9BF254641D06393A70A36F86B1* __this, const RuntimeMethod* method)
+{
+	return ((  LiquidRecipe_tF0CF4BB7A9361ABE25FE752E866A7D38F7F41235* (*) (Enumerator_t3E022F850B09BC9BF254641D06393A70A36F86B1*, const RuntimeMethod*))Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_gshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerReceiver_TriggerReaction_m29E0FB42C82786E1D63C3050AE7E3D6A1DA63BCC (BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* __this, LiquidRecipe_tF0CF4BB7A9361ABE25FE752E866A7D38F7F41235* ___0_recipe, const RuntimeMethod* method) ;
+inline bool Enumerator_MoveNext_mDF6DEE953A6C3EC2ED1A9C69E961E91BDD1BADC6 (Enumerator_t3E022F850B09BC9BF254641D06393A70A36F86B1* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Enumerator_t3E022F850B09BC9BF254641D06393A70A36F86B1*, const RuntimeMethod*))Enumerator_MoveNext_mE921CC8F29FBBDE7CC3209A0ED0D921D58D00BCB_gshared)(__this, method);
+}
+inline void Dictionary_2_Clear_m54832F1CB51F8F166CFA4980C219B03507F8437E (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9*, const RuntimeMethod*))Dictionary_2_Clear_m97AA589FB0CCE1240A0C9F7F7C32573B94FD2592_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9E3155FB84015C823606188F53B47CB44C444991 (String_t* ___0_str0, String_t* ___1_str1, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9 (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* Renderer_get_material_m5BA2A00816C4CC66580D4B2E409CF10718C15656 (Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Material_set_color_m5C32DEBB215FF9EE35E7B575297D8C2F29CC2A2D (Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_value, const RuntimeMethod* method) ;
+inline void Dictionary_2__ctor_m3B9D7D2783B71FBCFA8E7A4FCD0DC1D832AF15ED (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9*, const RuntimeMethod*))Dictionary_2__ctor_m7090A0C6890D4FE1C83844A6616D8E9A5AEC802C_gshared)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_clear_m02E023A7D396B973288B3915F6F24FBF7E0DC81D_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerWaterPourer_UpdateOwnLiquidVisual_mC35A258BF9CCD9187141587D95F2E1DC63186848 (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, const RuntimeMethod* method) ;
+inline XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B* Component_GetComponent_TisXRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B_m49377F1D0DBAB9BDC59DFC6851E9A5D687717C14 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SelectEnterEvent_tBA2614C8C25D8794D5804C4F66195D74E64FC5D0* XRBaseInteractable_get_selectEntered_m07EED7E3339456AF56A5C5BF7F5F96A3FDB107C0_inline (XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* __this, const RuntimeMethod* method) ;
+inline void UnityAction_1__ctor_mEE39E1A87376378311B4931978E8E07E589E9A24 (UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B*, RuntimeObject*, intptr_t, const RuntimeMethod*))UnityAction_1__ctor_m0C2FC6B483B474AE9596A43EBA7FF6E85503A92A_gshared)(__this, ___0_object, ___1_method, method);
+}
+inline void UnityEvent_1_AddListener_mAE71681FB0832FD7DBA813E5ADDBA574EA32EED2 (UnityEvent_1_t8C99CC340A51BB1718EAC4102D4F90EE78F667F8* __this, UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B* ___0_call, const RuntimeMethod* method)
+{
+	((  void (*) (UnityEvent_1_t8C99CC340A51BB1718EAC4102D4F90EE78F667F8*, UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B*, const RuntimeMethod*))UnityEvent_1_AddListener_m055233246714700E4BDAA62635BC0AA49E8165CC_gshared)(__this, ___0_call, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SelectExitEvent_t15DC0A39F9657BA9E6BAE6250D8D64C9671201F6* XRBaseInteractable_get_selectExited_m0296CEBB4427F63D460984FC32FA0C9C7ACED5A7_inline (XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* __this, const RuntimeMethod* method) ;
+inline void UnityAction_1__ctor_mD74501F5FCCC37863163D5E7155B6C8B9B366C40 (UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E*, RuntimeObject*, intptr_t, const RuntimeMethod*))UnityAction_1__ctor_m0C2FC6B483B474AE9596A43EBA7FF6E85503A92A_gshared)(__this, ___0_object, ___1_method, method);
+}
+inline void UnityEvent_1_AddListener_mB662756036996A6B6F83F6492CE9E26797AF9602 (UnityEvent_1_t6653C165067CA012C0771D17D5AF3506C58F446B* __this, UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E* ___0_call, const RuntimeMethod* method)
+{
+	((  void (*) (UnityEvent_1_t6653C165067CA012C0771D17D5AF3506C58F446B*, UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E*, const RuntimeMethod*))UnityEvent_1_AddListener_m055233246714700E4BDAA62635BC0AA49E8165CC_gshared)(__this, ___0_call, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ActivateEvent_tA1D392B588AC99958CB847AE6911DC5131BCFB43* XRBaseInteractable_get_activated_m591B08E81EAFB0744FE55C38E48D4521CDC0D441_inline (XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* __this, const RuntimeMethod* method) ;
+inline void UnityAction_1__ctor_mF849D1CE17A326AA2C8F72F3A2BDF6C3C987D4C1 (UnityAction_1_tF96B0EA61E25133CB537E4BDE3C90EF3387FF7E5* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (UnityAction_1_tF96B0EA61E25133CB537E4BDE3C90EF3387FF7E5*, RuntimeObject*, intptr_t, const RuntimeMethod*))UnityAction_1__ctor_m0C2FC6B483B474AE9596A43EBA7FF6E85503A92A_gshared)(__this, ___0_object, ___1_method, method);
+}
+inline void UnityEvent_1_AddListener_mEF66295E608214778EDCF6A989C6645463CAF0E1 (UnityEvent_1_tEC38375A3667634400B758463CD6936646CE1ED8* __this, UnityAction_1_tF96B0EA61E25133CB537E4BDE3C90EF3387FF7E5* ___0_call, const RuntimeMethod* method)
+{
+	((  void (*) (UnityEvent_1_tEC38375A3667634400B758463CD6936646CE1ED8*, UnityAction_1_tF96B0EA61E25133CB537E4BDE3C90EF3387FF7E5*, const RuntimeMethod*))UnityEvent_1_AddListener_m055233246714700E4BDAA62635BC0AA49E8165CC_gshared)(__this, ___0_call, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DeactivateEvent_tFE44262C3D8377F947FD46D4561BB9DAC7E0785D* XRBaseInteractable_get_deactivated_m7484298010CF9614EABA301EFA2BA9A4F0E35F7E_inline (XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* __this, const RuntimeMethod* method) ;
+inline void UnityAction_1__ctor_mBDA1C72DBC9318EED1EF6E8E768E9E9FB88E487E (UnityAction_1_t004E838882A666E66702D0EC5DEA62C3733839C4* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (UnityAction_1_t004E838882A666E66702D0EC5DEA62C3733839C4*, RuntimeObject*, intptr_t, const RuntimeMethod*))UnityAction_1__ctor_m0C2FC6B483B474AE9596A43EBA7FF6E85503A92A_gshared)(__this, ___0_object, ___1_method, method);
+}
+inline void UnityEvent_1_AddListener_m3579083CD0ADF36A2123FD575E43FCA2FE376854 (UnityEvent_1_tE847E7CEE2FFE0AFBB1D8E8F6D62843F7AF62E40* __this, UnityAction_1_t004E838882A666E66702D0EC5DEA62C3733839C4* ___0_call, const RuntimeMethod* method)
+{
+	((  void (*) (UnityEvent_1_tE847E7CEE2FFE0AFBB1D8E8F6D62843F7AF62E40*, UnityAction_1_t004E838882A666E66702D0EC5DEA62C3733839C4*, const RuntimeMethod*))UnityEvent_1_AddListener_m055233246714700E4BDAA62635BC0AA49E8165CC_gshared)(__this, ___0_call, method);
+}
+inline void UnityEvent_1_RemoveListener_m1008B118B379B498B23E13BB88779719C22EB9EB (UnityEvent_1_t8C99CC340A51BB1718EAC4102D4F90EE78F667F8* __this, UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B* ___0_call, const RuntimeMethod* method)
+{
+	((  void (*) (UnityEvent_1_t8C99CC340A51BB1718EAC4102D4F90EE78F667F8*, UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B*, const RuntimeMethod*))UnityEvent_1_RemoveListener_m904FA6BDD0D33FDF8650EF816FF5C131867E693E_gshared)(__this, ___0_call, method);
+}
+inline void UnityEvent_1_RemoveListener_m4353C3D43531002B6FBE7556246DB0A261672F9B (UnityEvent_1_t6653C165067CA012C0771D17D5AF3506C58F446B* __this, UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E* ___0_call, const RuntimeMethod* method)
+{
+	((  void (*) (UnityEvent_1_t6653C165067CA012C0771D17D5AF3506C58F446B*, UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E*, const RuntimeMethod*))UnityEvent_1_RemoveListener_m904FA6BDD0D33FDF8650EF816FF5C131867E693E_gshared)(__this, ___0_call, method);
+}
+inline void UnityEvent_1_RemoveListener_m4859FC160556C5E6D4AB6130DA291861EE9C9709 (UnityEvent_1_tEC38375A3667634400B758463CD6936646CE1ED8* __this, UnityAction_1_tF96B0EA61E25133CB537E4BDE3C90EF3387FF7E5* ___0_call, const RuntimeMethod* method)
+{
+	((  void (*) (UnityEvent_1_tEC38375A3667634400B758463CD6936646CE1ED8*, UnityAction_1_tF96B0EA61E25133CB537E4BDE3C90EF3387FF7E5*, const RuntimeMethod*))UnityEvent_1_RemoveListener_m904FA6BDD0D33FDF8650EF816FF5C131867E693E_gshared)(__this, ___0_call, method);
+}
+inline void UnityEvent_1_RemoveListener_m5DE60F5A47ACA95CDCF0620441AF3B22B69A8F7D (UnityEvent_1_tE847E7CEE2FFE0AFBB1D8E8F6D62843F7AF62E40* __this, UnityAction_1_t004E838882A666E66702D0EC5DEA62C3733839C4* ___0_call, const RuntimeMethod* method)
+{
+	((  void (*) (UnityEvent_1_tE847E7CEE2FFE0AFBB1D8E8F6D62843F7AF62E40*, UnityAction_1_t004E838882A666E66702D0EC5DEA62C3733839C4*, const RuntimeMethod*))UnityEvent_1_RemoveListener_m904FA6BDD0D33FDF8650EF816FF5C131867E693E_gshared)(__this, ___0_call, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerWaterPourer_StopPouring_m46829AF4096528A019B72C530330F6294A8D763D (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerWaterPourer_PourLiquidSmoothly_mA2953A674795F0828B3B8BF5CDE86973D0342806 (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerWaterPourer_StopPouringEffects_m0FEC5BE7EC3EC5615EC64D771E8CDD369800C4F4 (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865 (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerReceiver_AddLiquid_m6A4E62451DB839854A56163FCD5D8EABB418470D (BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* __this, String_t* ___0_incomingName, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_incomingColor, float ___2_amount, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerWaterPourer_PlayPourEffect_mC26E466799C320D086C955BF391C07A5C95B1AAE (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParticleSystem_get_isPlaying_mC5170DA3C904670B88200C8DA1E0F8FC1BC7C42B (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem_Play_mD943E601BFE16CB9BB5D1F5E6AED5C36F5F11EF5 (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioSource_get_isPlaying_mC203303F2F7146B2C056CB47B9391463FDF408FC (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_Play_m95DF07111C61D0E0F00257A00384D31531D590C3 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem_Stop_m2D8D4967496EF0F5BFEF679C49A9E65A9646C423 (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_Stop_m318F17F17A147C77FF6E0A5A7A6BE057DB90F537 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_cyan_m182A29E7475C0A98ACC03E1CF5252BAB83F0BA31_inline (const RuntimeMethod* method) ;
+inline BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* Component_GetComponentInParent_TisBeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9_mFC6098CB63EB5C58844B95099FDCF362094F65EB (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponentInParent_TisRuntimeObject_m6746D6BB99912B1B509746C993906492F86CD119_gshared)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF (ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A* __this, const RuntimeMethod* method) ;
+inline BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* Component_GetComponentInParent_TisBeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533_m9CF3DCC81C4519AA62BDB09BD4054C4D279C955F (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponentInParent_TisRuntimeObject_m6746D6BB99912B1B509746C993906492F86CD119_gshared)(__this, method);
+}
+inline LiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147* Component_GetComponent_TisLiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147_m318738E2A66370BAD9E522FC275DDCEEFEF53630 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  LiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* LiquidArea_get_Receiver_mD5E15872724CFCAAC0D90CB3C9223018CF527DC7_inline (LiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BeakerWaterPourer_SetTarget_m6B74E14E387FC4D91370D358AF5ED747D71EF94A_inline (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* ___0_receiver, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerWaterPourer_ClearTarget_mE9341934281BED65B654AE5466D4693589D22424 (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* ___0_receiver, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Transform_get_localRotation_mD53D37611A5DAE93EC6C7BBCAC337408C5CACA77 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_localEulerAngles_m358AA9AE8FA24FD1BB7842D231C8644D1C2910C6 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Euler_m9262AB29E3E9CE94EF71051F38A28E82AEC73F90_inline (float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Lerp_m259606226726C2F46E079A5A688B9E24FF7E9A0D_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_a, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_localRotation_mAB4A011D134BA58AB780BECC0025CA65F16185FA (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B (RuntimeArray* ___0_array, RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 ___1_fldHandle, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Internal_FromEulerRad_mD0C4C0EFE1D70EC0EA4A92B11F1A4D5B0A134E49 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_euler, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Internal_Lerp_mB9D9E19C29CA86767758B70DCFF9DB7C65821B39 (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* ___0_a, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* ___1_b, float ___2_t, const RuntimeMethod* method) ;
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 74998
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerReceiver_Awake_mF4C664F1B068D6A0E9F11847835BDE95B324B359 (BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:30>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___liquid;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_004d;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:32>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = __this->___liquid;
+		NullCheck(L_2);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F(L_2, NULL);
+		__this->___baseScale = L_3;
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:33>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = __this->___liquid;
+		NullCheck(L_4);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_4, NULL);
+		__this->___initialLocalPosition = L_5;
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:34>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6 = __this->___liquid;
+		NullCheck(L_6);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7;
+		L_7 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_6, NULL);
+		float L_8 = __this->___currentVolume;
+		NullCheck(L_7);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_7, (bool)((((float)L_8) > ((float)(0.0f)))? 1 : 0), NULL);
+	}
+
+IL_004d:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:36>
+		return;
+	}
+}
+// Method Definition Index: 74999
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerReceiver_AddLiquid_m6A4E62451DB839854A56163FCD5D8EABB418470D (BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* __this, String_t* ___0_incomingName, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_incomingColor, float ___2_amount, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_Add_m787336866CB5447623BBE9C53570F28C3DA2D38B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_ContainsKey_m1A27BC9CF50D35530441CEA168D31238D61AD3DF_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_get_Item_m10492B8BDAD4A67A649123E4D6A966788F5934EC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_set_Item_m14CD98262463C5CFD081DE1CF30325E54465CD3A_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralEA35FBBF2A0FD10C87C2413DE4D4ACFD25E8E46B);
+		s_Il2CppMethodInitialized = true;
+	}
+	Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* V_0 = NULL;
+	String_t* V_1 = NULL;
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:41>
+		float L_0 = __this->___currentVolume;
+		float L_1 = ___2_amount;
+		__this->___currentVolume = ((float)il2cpp_codegen_add(L_0, L_1));
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:42>
+		float L_2 = __this->___currentVolume;
+		float L_3 = __this->___maxVolume;
+		float L_4;
+		L_4 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_2, (0.0f), L_3, NULL);
+		__this->___currentVolume = L_4;
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:45>
+		Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* L_5 = __this->___liquidContents;
+		String_t* L_6 = ___0_incomingName;
+		NullCheck(L_5);
+		bool L_7;
+		L_7 = Dictionary_2_ContainsKey_m1A27BC9CF50D35530441CEA168D31238D61AD3DF(L_5, L_6, Dictionary_2_ContainsKey_m1A27BC9CF50D35530441CEA168D31238D61AD3DF_RuntimeMethod_var);
+		if (!L_7)
+		{
+			goto IL_0053;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:47>
+		Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* L_8 = __this->___liquidContents;
+		V_0 = L_8;
+		String_t* L_9 = ___0_incomingName;
+		V_1 = L_9;
+		Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* L_10 = V_0;
+		String_t* L_11 = V_1;
+		Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* L_12 = V_0;
+		String_t* L_13 = V_1;
+		NullCheck(L_12);
+		float L_14;
+		L_14 = Dictionary_2_get_Item_m10492B8BDAD4A67A649123E4D6A966788F5934EC(L_12, L_13, Dictionary_2_get_Item_m10492B8BDAD4A67A649123E4D6A966788F5934EC_RuntimeMethod_var);
+		float L_15 = ___2_amount;
+		NullCheck(L_10);
+		Dictionary_2_set_Item_m14CD98262463C5CFD081DE1CF30325E54465CD3A(L_10, L_11, ((float)il2cpp_codegen_add(L_14, L_15)), Dictionary_2_set_Item_m14CD98262463C5CFD081DE1CF30325E54465CD3A_RuntimeMethod_var);
+		goto IL_0060;
+	}
+
+IL_0053:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:51>
+		Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* L_16 = __this->___liquidContents;
+		String_t* L_17 = ___0_incomingName;
+		float L_18 = ___2_amount;
+		NullCheck(L_16);
+		Dictionary_2_Add_m787336866CB5447623BBE9C53570F28C3DA2D38B(L_16, L_17, L_18, Dictionary_2_Add_m787336866CB5447623BBE9C53570F28C3DA2D38B_RuntimeMethod_var);
+	}
+
+IL_0060:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:55>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_19 = ___1_incomingColor;
+		float L_20 = ___2_amount;
+		BeakerReceiver_CalculateBlendedVisual_m5727D921BB83B1509816E312ED879A35991A2E14(__this, L_19, L_20, NULL);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:58>
+		BeakerReceiver_CheckForRecipes_mD6198D594A78141A6C09EA8D71C930CA5F642DE1(__this, NULL);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:61>
+		BeakerReceiver_UpdateLiquidVisual_m52D8165BCD96454DF6A6B27DBA123664A0BFC0B0(__this, NULL);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:63>
+		String_t* L_21 = __this->___currentLiquidName;
+		float L_22 = __this->___currentVolume;
+		float L_23 = L_22;
+		RuntimeObject* L_24 = Box(il2cpp_defaults.single_class, &L_23);
+		String_t* L_25;
+		L_25 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralEA35FBBF2A0FD10C87C2413DE4D4ACFD25E8E46B, L_21, L_24, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_25, NULL);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:64>
+		return;
+	}
+}
+// Method Definition Index: 75000
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerReceiver_CalculateBlendedVisual_m5727D921BB83B1509816E312ED879A35991A2E14 (BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_incomingColor, float ___1_amount, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:68>
+		float L_0 = __this->___currentVolume;
+		float L_1 = ___1_amount;
+		if ((!(((float)L_0) <= ((float)L_1))))
+		{
+			goto IL_0011;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:71>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_2 = ___0_incomingColor;
+		__this->___currentLiquidColor = L_2;
+		return;
+	}
+
+IL_0011:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:77>
+		float L_3 = ___1_amount;
+		float L_4 = __this->___currentVolume;
+		V_0 = ((float)(L_3/L_4));
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:78>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_5 = __this->___currentLiquidColor;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_6 = ___0_incomingColor;
+		float L_7 = V_0;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_8;
+		L_8 = Color_Lerp_mE79F87889843ECDC188E4CB5B5E1F1B2256E5EBE_inline(L_5, L_6, L_7, NULL);
+		__this->___currentLiquidColor = L_8;
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:80>
+		return;
+	}
+}
+// Method Definition Index: 75001
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerReceiver_CheckForRecipes_mD6198D594A78141A6C09EA8D71C930CA5F642DE1 (BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_ContainsKey_m1A27BC9CF50D35530441CEA168D31238D61AD3DF_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_get_Item_m10492B8BDAD4A67A649123E4D6A966788F5934EC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_Dispose_m225F63B913DFBF319EE049407E62F22CDD0BB937_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_MoveNext_mDF6DEE953A6C3EC2ED1A9C69E961E91BDD1BADC6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_get_Current_mDB78A7AD8308D25FF9A2427C8925BBC29AB2039C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_GetEnumerator_m4E0699015C1E04E1D9F22064C38E156AF91C591F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m62641A9E33A58AC8C06B227BE547381618E47E3F_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Enumerator_t3E022F850B09BC9BF254641D06393A70A36F86B1 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	LiquidRecipe_tF0CF4BB7A9361ABE25FE752E866A7D38F7F41235* V_1 = NULL;
+	float V_2 = 0.0f;
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:84>
+		List_1_tF1EFB2D4EEFB1C2C4A0893126CE861999E031AEF* L_0 = __this->___recipes;
+		if (!L_0)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		List_1_tF1EFB2D4EEFB1C2C4A0893126CE861999E031AEF* L_1 = __this->___recipes;
+		NullCheck(L_1);
+		int32_t L_2;
+		L_2 = List_1_get_Count_m62641A9E33A58AC8C06B227BE547381618E47E3F_inline(L_1, List_1_get_Count_m62641A9E33A58AC8C06B227BE547381618E47E3F_RuntimeMethod_var);
+		if (L_2)
+		{
+			goto IL_0016;
+		}
+	}
+
+IL_0015:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:84>
+		return;
+	}
+
+IL_0016:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:86>
+		List_1_tF1EFB2D4EEFB1C2C4A0893126CE861999E031AEF* L_3 = __this->___recipes;
+		NullCheck(L_3);
+		Enumerator_t3E022F850B09BC9BF254641D06393A70A36F86B1 L_4;
+		L_4 = List_1_GetEnumerator_m4E0699015C1E04E1D9F22064C38E156AF91C591F(L_3, List_1_GetEnumerator_m4E0699015C1E04E1D9F22064C38E156AF91C591F_RuntimeMethod_var);
+		V_0 = L_4;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0098:
+			{
+				Enumerator_Dispose_m225F63B913DFBF319EE049407E62F22CDD0BB937((&V_0), Enumerator_Dispose_m225F63B913DFBF319EE049407E62F22CDD0BB937_RuntimeMethod_var);
+				return;
+			}
+		});
+		try
+		{
+			{
+				goto IL_008d_1;
+			}
+
+IL_0024_1:
+			{
+				//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:86>
+				LiquidRecipe_tF0CF4BB7A9361ABE25FE752E866A7D38F7F41235* L_5;
+				L_5 = Enumerator_get_Current_mDB78A7AD8308D25FF9A2427C8925BBC29AB2039C_inline((&V_0), Enumerator_get_Current_mDB78A7AD8308D25FF9A2427C8925BBC29AB2039C_RuntimeMethod_var);
+				V_1 = L_5;
+				//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:89>
+				Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* L_6 = __this->___liquidContents;
+				LiquidRecipe_tF0CF4BB7A9361ABE25FE752E866A7D38F7F41235* L_7 = V_1;
+				NullCheck(L_7);
+				String_t* L_8 = L_7->___liquidA;
+				NullCheck(L_6);
+				bool L_9;
+				L_9 = Dictionary_2_ContainsKey_m1A27BC9CF50D35530441CEA168D31238D61AD3DF(L_6, L_8, Dictionary_2_ContainsKey_m1A27BC9CF50D35530441CEA168D31238D61AD3DF_RuntimeMethod_var);
+				if (!L_9)
+				{
+					goto IL_008d_1;
+				}
+			}
+			{
+				Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* L_10 = __this->___liquidContents;
+				LiquidRecipe_tF0CF4BB7A9361ABE25FE752E866A7D38F7F41235* L_11 = V_1;
+				NullCheck(L_11);
+				String_t* L_12 = L_11->___liquidB;
+				NullCheck(L_10);
+				bool L_13;
+				L_13 = Dictionary_2_ContainsKey_m1A27BC9CF50D35530441CEA168D31238D61AD3DF(L_10, L_12, Dictionary_2_ContainsKey_m1A27BC9CF50D35530441CEA168D31238D61AD3DF_RuntimeMethod_var);
+				if (!L_13)
+				{
+					goto IL_008d_1;
+				}
+			}
+			{
+				//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:91>
+				Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* L_14 = __this->___liquidContents;
+				LiquidRecipe_tF0CF4BB7A9361ABE25FE752E866A7D38F7F41235* L_15 = V_1;
+				NullCheck(L_15);
+				String_t* L_16 = L_15->___liquidA;
+				NullCheck(L_14);
+				float L_17;
+				L_17 = Dictionary_2_get_Item_m10492B8BDAD4A67A649123E4D6A966788F5934EC(L_14, L_16, Dictionary_2_get_Item_m10492B8BDAD4A67A649123E4D6A966788F5934EC_RuntimeMethod_var);
+				//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:92>
+				Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* L_18 = __this->___liquidContents;
+				LiquidRecipe_tF0CF4BB7A9361ABE25FE752E866A7D38F7F41235* L_19 = V_1;
+				NullCheck(L_19);
+				String_t* L_20 = L_19->___liquidB;
+				NullCheck(L_18);
+				float L_21;
+				L_21 = Dictionary_2_get_Item_m10492B8BDAD4A67A649123E4D6A966788F5934EC(L_18, L_20, Dictionary_2_get_Item_m10492B8BDAD4A67A649123E4D6A966788F5934EC_RuntimeMethod_var);
+				V_2 = L_21;
+				//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:95>
+				if ((!(((float)L_17) > ((float)(5.0f)))))
+				{
+					goto IL_008d_1;
+				}
+			}
+			{
+				float L_22 = V_2;
+				if ((!(((float)L_22) > ((float)(5.0f)))))
+				{
+					goto IL_008d_1;
+				}
+			}
+			{
+				//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:97>
+				LiquidRecipe_tF0CF4BB7A9361ABE25FE752E866A7D38F7F41235* L_23 = V_1;
+				BeakerReceiver_TriggerReaction_m29E0FB42C82786E1D63C3050AE7E3D6A1DA63BCC(__this, L_23, NULL);
+				//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:98>
+				goto IL_00a6;
+			}
+
+IL_008d_1:
+			{
+				//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:86>
+				bool L_24;
+				L_24 = Enumerator_MoveNext_mDF6DEE953A6C3EC2ED1A9C69E961E91BDD1BADC6((&V_0), Enumerator_MoveNext_mDF6DEE953A6C3EC2ED1A9C69E961E91BDD1BADC6_RuntimeMethod_var);
+				if (L_24)
+				{
+					goto IL_0024_1;
+				}
+			}
+			{
+				goto IL_00a6;
+			}
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_00a6:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:102>
+		return;
+	}
+}
+// Method Definition Index: 75002
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerReceiver_TriggerReaction_m29E0FB42C82786E1D63C3050AE7E3D6A1DA63BCC (BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* __this, LiquidRecipe_tF0CF4BB7A9361ABE25FE752E866A7D38F7F41235* ___0_recipe, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_Add_m787336866CB5447623BBE9C53570F28C3DA2D38B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_Clear_m54832F1CB51F8F166CFA4980C219B03507F8437E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7DC82C6D177B80817463EB5AC92B29AB72FDC6CB);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:107>
+		Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* L_0 = __this->___liquidContents;
+		NullCheck(L_0);
+		Dictionary_2_Clear_m54832F1CB51F8F166CFA4980C219B03507F8437E(L_0, Dictionary_2_Clear_m54832F1CB51F8F166CFA4980C219B03507F8437E_RuntimeMethod_var);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:108>
+		Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* L_1 = __this->___liquidContents;
+		LiquidRecipe_tF0CF4BB7A9361ABE25FE752E866A7D38F7F41235* L_2 = ___0_recipe;
+		NullCheck(L_2);
+		String_t* L_3 = L_2->___resultLiquidName;
+		float L_4 = __this->___currentVolume;
+		NullCheck(L_1);
+		Dictionary_2_Add_m787336866CB5447623BBE9C53570F28C3DA2D38B(L_1, L_3, L_4, Dictionary_2_Add_m787336866CB5447623BBE9C53570F28C3DA2D38B_RuntimeMethod_var);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:111>
+		LiquidRecipe_tF0CF4BB7A9361ABE25FE752E866A7D38F7F41235* L_5 = ___0_recipe;
+		NullCheck(L_5);
+		String_t* L_6 = L_5->___resultLiquidName;
+		__this->___currentLiquidName = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentLiquidName), (void*)L_6);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:112>
+		LiquidRecipe_tF0CF4BB7A9361ABE25FE752E866A7D38F7F41235* L_7 = ___0_recipe;
+		NullCheck(L_7);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_8 = L_7->___resultColor;
+		__this->___currentLiquidColor = L_8;
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:114>
+		String_t* L_9 = __this->___currentLiquidName;
+		String_t* L_10;
+		L_10 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral7DC82C6D177B80817463EB5AC92B29AB72FDC6CB, L_9, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_10, NULL);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:115>
+		return;
+	}
+}
+// Method Definition Index: 75003
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerReceiver_UpdateLiquidVisual_m52D8165BCD96454DF6A6B27DBA123664A0BFC0B0 (BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:119>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___liquid;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:119>
+		return;
+	}
+
+IL_000f:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:121>
+		float L_2 = __this->___currentVolume;
+		if ((!(((float)L_2) <= ((float)(0.0f)))))
+		{
+			goto IL_002e;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:123>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = __this->___liquid;
+		NullCheck(L_3);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4;
+		L_4 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_3, NULL);
+		NullCheck(L_4);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_4, (bool)0, NULL);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:124>
+		return;
+	}
+
+IL_002e:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:127>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = __this->___liquid;
+		NullCheck(L_5);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6;
+		L_6 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_5, NULL);
+		NullCheck(L_6);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_6, (bool)1, NULL);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:129>
+		float L_7 = __this->___currentVolume;
+		float L_8 = __this->___maxVolume;
+		V_0 = ((float)(L_7/L_8));
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:130>
+		float L_9 = __this->___maxLiquidScaleY;
+		float L_10 = V_0;
+		V_1 = ((float)il2cpp_codegen_multiply(L_9, L_10));
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:133>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11 = __this->___liquid;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = __this->___initialLocalPosition;
+		NullCheck(L_11);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_11, L_12, NULL);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:134>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_13 = __this->___liquid;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_14 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___baseScale);
+		float L_15 = L_14->___x;
+		float L_16 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_17 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___baseScale);
+		float L_18 = L_17->___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		memset((&L_19), 0, sizeof(L_19));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_19), L_15, L_16, L_18, NULL);
+		NullCheck(L_13);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_13, L_19, NULL);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:136>
+		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_20 = __this->___liquidRenderer;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_21;
+		L_21 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_20, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_21)
+		{
+			goto IL_00b2;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:138>
+		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_22 = __this->___liquidRenderer;
+		NullCheck(L_22);
+		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_23;
+		L_23 = Renderer_get_material_m5BA2A00816C4CC66580D4B2E409CF10718C15656(L_22, NULL);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_24 = __this->___currentLiquidColor;
+		NullCheck(L_23);
+		Material_set_color_m5C32DEBB215FF9EE35E7B575297D8C2F29CC2A2D(L_23, L_24, NULL);
+	}
+
+IL_00b2:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:140>
+		return;
+	}
+}
+// Method Definition Index: 75004
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerReceiver_ClearLiquid_m9934E9E28AA7B2109A6465D5BE6AD63F04BE5845 (BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_Clear_m54832F1CB51F8F166CFA4980C219B03507F8437E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral32189949CB1CA4A6EBB1A643EBE2DB69713D5407);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:144>
+		__this->___currentVolume = (0.0f);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:145>
+		Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* L_0 = __this->___liquidContents;
+		NullCheck(L_0);
+		Dictionary_2_Clear_m54832F1CB51F8F166CFA4980C219B03507F8437E(L_0, Dictionary_2_Clear_m54832F1CB51F8F166CFA4980C219B03507F8437E_RuntimeMethod_var);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:146>
+		__this->___currentLiquidName = _stringLiteral32189949CB1CA4A6EBB1A643EBE2DB69713D5407;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentLiquidName), (void*)_stringLiteral32189949CB1CA4A6EBB1A643EBE2DB69713D5407);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:147>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1 = __this->___liquid;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_2;
+		L_2 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_2)
+		{
+			goto IL_0040;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:147>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = __this->___liquid;
+		NullCheck(L_3);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4;
+		L_4 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_3, NULL);
+		NullCheck(L_4);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_4, (bool)0, NULL);
+	}
+
+IL_0040:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:148>
+		return;
+	}
+}
+// Method Definition Index: 75005
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float BeakerReceiver_GetCurrentVolume_m3D753B6FC679337B269A3AC55085699EEC22A60D (BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:150>
+		float L_0 = __this->___currentVolume;
+		return L_0;
+	}
+}
+// Method Definition Index: 75006
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerReceiver__ctor_mF29C09F6CF7A3AB71475A3B2EB0B272589681BF9 (BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_m3B9D7D2783B71FBCFA8E7A4FCD0DC1D832AF15ED_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral32189949CB1CA4A6EBB1A643EBE2DB69713D5407);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:11>
+		__this->___maxVolume = (100.0f);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:15>
+		__this->___maxLiquidScaleY = (0.25f);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:21>
+		Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* L_0 = (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9*)il2cpp_codegen_object_new(Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9_il2cpp_TypeInfo_var);
+		Dictionary_2__ctor_m3B9D7D2783B71FBCFA8E7A4FCD0DC1D832AF15ED(L_0, Dictionary_2__ctor_m3B9D7D2783B71FBCFA8E7A4FCD0DC1D832AF15ED_RuntimeMethod_var);
+		__this->___liquidContents = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___liquidContents), (void*)L_0);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:23>
+		__this->___currentLiquidName = _stringLiteral32189949CB1CA4A6EBB1A643EBE2DB69713D5407;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentLiquidName), (void*)_stringLiteral32189949CB1CA4A6EBB1A643EBE2DB69713D5407);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerReceiver.cs:24>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_1;
+		L_1 = Color_get_clear_m02E023A7D396B973288B3915F6F24FBF7E0DC81D_inline(NULL);
+		__this->___currentLiquidColor = L_1;
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75007
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerWaterPourer_Awake_m5562239245ED9AA80BB512D2E3CDFC69B26FFBFF (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BeakerWaterPourer_OnActivated_mF213A64722EB40FAE233CB216F171F0C94615529_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BeakerWaterPourer_OnDeactivated_m76ADB1BA5360A0415CE02F9199061BF14BCD9D54_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BeakerWaterPourer_OnGrabbed_mD752EA6550D287FF4651BF453E9BE82561E930B0_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BeakerWaterPourer_OnReleased_m9DDDBF90128507725ED23CE99C68D82B9008D91F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisXRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B_m49377F1D0DBAB9BDC59DFC6851E9A5D687717C14_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_1_t004E838882A666E66702D0EC5DEA62C3733839C4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_1_tF96B0EA61E25133CB537E4BDE3C90EF3387FF7E5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEvent_1_AddListener_m3579083CD0ADF36A2123FD575E43FCA2FE376854_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEvent_1_AddListener_mAE71681FB0832FD7DBA813E5ADDBA574EA32EED2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEvent_1_AddListener_mB662756036996A6B6F83F6492CE9E26797AF9602_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEvent_1_AddListener_mEF66295E608214778EDCF6A989C6645463CAF0E1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1C73C06A36A15C6B4D0FA10706B33048E44AA126);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:34>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___liquid;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0036;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:36>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = __this->___liquid;
+		NullCheck(L_2);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F(L_2, NULL);
+		__this->___fullScale = L_3;
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:37>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = __this->___liquid;
+		NullCheck(L_4);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_4, NULL);
+		__this->___initialLocalPosition = L_5;
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:38>
+		BeakerWaterPourer_UpdateOwnLiquidVisual_mC35A258BF9CCD9187141587D95F2E1DC63186848(__this, NULL);
+	}
+
+IL_0036:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:41>
+		XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B* L_6 = __this->___grabInteractable;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_7;
+		L_7 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_6, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_7)
+		{
+			goto IL_0050;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:43>
+		XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B* L_8;
+		L_8 = Component_GetComponent_TisXRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B_m49377F1D0DBAB9BDC59DFC6851E9A5D687717C14(__this, Component_GetComponent_TisXRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B_m49377F1D0DBAB9BDC59DFC6851E9A5D687717C14_RuntimeMethod_var);
+		__this->___grabInteractable = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___grabInteractable), (void*)L_8);
+	}
+
+IL_0050:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:46>
+		XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B* L_9 = __this->___grabInteractable;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_10;
+		L_10 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_9, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_10)
+		{
+			goto IL_00cf;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:48>
+		XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B* L_11 = __this->___grabInteractable;
+		NullCheck(L_11);
+		SelectEnterEvent_tBA2614C8C25D8794D5804C4F66195D74E64FC5D0* L_12;
+		L_12 = XRBaseInteractable_get_selectEntered_m07EED7E3339456AF56A5C5BF7F5F96A3FDB107C0_inline(L_11, NULL);
+		UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B* L_13 = (UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B*)il2cpp_codegen_object_new(UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B_il2cpp_TypeInfo_var);
+		UnityAction_1__ctor_mEE39E1A87376378311B4931978E8E07E589E9A24(L_13, __this, (intptr_t)((void*)BeakerWaterPourer_OnGrabbed_mD752EA6550D287FF4651BF453E9BE82561E930B0_RuntimeMethod_var), NULL);
+		NullCheck(L_12);
+		UnityEvent_1_AddListener_mAE71681FB0832FD7DBA813E5ADDBA574EA32EED2(L_12, L_13, UnityEvent_1_AddListener_mAE71681FB0832FD7DBA813E5ADDBA574EA32EED2_RuntimeMethod_var);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:49>
+		XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B* L_14 = __this->___grabInteractable;
+		NullCheck(L_14);
+		SelectExitEvent_t15DC0A39F9657BA9E6BAE6250D8D64C9671201F6* L_15;
+		L_15 = XRBaseInteractable_get_selectExited_m0296CEBB4427F63D460984FC32FA0C9C7ACED5A7_inline(L_14, NULL);
+		UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E* L_16 = (UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E*)il2cpp_codegen_object_new(UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E_il2cpp_TypeInfo_var);
+		UnityAction_1__ctor_mD74501F5FCCC37863163D5E7155B6C8B9B366C40(L_16, __this, (intptr_t)((void*)BeakerWaterPourer_OnReleased_m9DDDBF90128507725ED23CE99C68D82B9008D91F_RuntimeMethod_var), NULL);
+		NullCheck(L_15);
+		UnityEvent_1_AddListener_mB662756036996A6B6F83F6492CE9E26797AF9602(L_15, L_16, UnityEvent_1_AddListener_mB662756036996A6B6F83F6492CE9E26797AF9602_RuntimeMethod_var);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:50>
+		XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B* L_17 = __this->___grabInteractable;
+		NullCheck(L_17);
+		ActivateEvent_tA1D392B588AC99958CB847AE6911DC5131BCFB43* L_18;
+		L_18 = XRBaseInteractable_get_activated_m591B08E81EAFB0744FE55C38E48D4521CDC0D441_inline(L_17, NULL);
+		UnityAction_1_tF96B0EA61E25133CB537E4BDE3C90EF3387FF7E5* L_19 = (UnityAction_1_tF96B0EA61E25133CB537E4BDE3C90EF3387FF7E5*)il2cpp_codegen_object_new(UnityAction_1_tF96B0EA61E25133CB537E4BDE3C90EF3387FF7E5_il2cpp_TypeInfo_var);
+		UnityAction_1__ctor_mF849D1CE17A326AA2C8F72F3A2BDF6C3C987D4C1(L_19, __this, (intptr_t)((void*)BeakerWaterPourer_OnActivated_mF213A64722EB40FAE233CB216F171F0C94615529_RuntimeMethod_var), NULL);
+		NullCheck(L_18);
+		UnityEvent_1_AddListener_mEF66295E608214778EDCF6A989C6645463CAF0E1(L_18, L_19, UnityEvent_1_AddListener_mEF66295E608214778EDCF6A989C6645463CAF0E1_RuntimeMethod_var);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:51>
+		XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B* L_20 = __this->___grabInteractable;
+		NullCheck(L_20);
+		DeactivateEvent_tFE44262C3D8377F947FD46D4561BB9DAC7E0785D* L_21;
+		L_21 = XRBaseInteractable_get_deactivated_m7484298010CF9614EABA301EFA2BA9A4F0E35F7E_inline(L_20, NULL);
+		UnityAction_1_t004E838882A666E66702D0EC5DEA62C3733839C4* L_22 = (UnityAction_1_t004E838882A666E66702D0EC5DEA62C3733839C4*)il2cpp_codegen_object_new(UnityAction_1_t004E838882A666E66702D0EC5DEA62C3733839C4_il2cpp_TypeInfo_var);
+		UnityAction_1__ctor_mBDA1C72DBC9318EED1EF6E8E768E9E9FB88E487E(L_22, __this, (intptr_t)((void*)BeakerWaterPourer_OnDeactivated_m76ADB1BA5360A0415CE02F9199061BF14BCD9D54_RuntimeMethod_var), NULL);
+		NullCheck(L_21);
+		UnityEvent_1_AddListener_m3579083CD0ADF36A2123FD575E43FCA2FE376854(L_21, L_22, UnityEvent_1_AddListener_m3579083CD0ADF36A2123FD575E43FCA2FE376854_RuntimeMethod_var);
+		return;
+	}
+
+IL_00cf:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:55>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral1C73C06A36A15C6B4D0FA10706B33048E44AA126, NULL);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:57>
+		return;
+	}
+}
+// Method Definition Index: 75008
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerWaterPourer_OnDestroy_m33C14E2DFCC22D58414E2EB48347118F81435701 (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BeakerWaterPourer_OnActivated_mF213A64722EB40FAE233CB216F171F0C94615529_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BeakerWaterPourer_OnDeactivated_m76ADB1BA5360A0415CE02F9199061BF14BCD9D54_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BeakerWaterPourer_OnGrabbed_mD752EA6550D287FF4651BF453E9BE82561E930B0_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BeakerWaterPourer_OnReleased_m9DDDBF90128507725ED23CE99C68D82B9008D91F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_1_t004E838882A666E66702D0EC5DEA62C3733839C4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_1_tF96B0EA61E25133CB537E4BDE3C90EF3387FF7E5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEvent_1_RemoveListener_m1008B118B379B498B23E13BB88779719C22EB9EB_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEvent_1_RemoveListener_m4353C3D43531002B6FBE7556246DB0A261672F9B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEvent_1_RemoveListener_m4859FC160556C5E6D4AB6130DA291861EE9C9709_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEvent_1_RemoveListener_m5DE60F5A47ACA95CDCF0620441AF3B22B69A8F7D_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:61>
+		XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B* L_0 = __this->___grabInteractable;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_007e;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:63>
+		XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B* L_2 = __this->___grabInteractable;
+		NullCheck(L_2);
+		SelectEnterEvent_tBA2614C8C25D8794D5804C4F66195D74E64FC5D0* L_3;
+		L_3 = XRBaseInteractable_get_selectEntered_m07EED7E3339456AF56A5C5BF7F5F96A3FDB107C0_inline(L_2, NULL);
+		UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B* L_4 = (UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B*)il2cpp_codegen_object_new(UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B_il2cpp_TypeInfo_var);
+		UnityAction_1__ctor_mEE39E1A87376378311B4931978E8E07E589E9A24(L_4, __this, (intptr_t)((void*)BeakerWaterPourer_OnGrabbed_mD752EA6550D287FF4651BF453E9BE82561E930B0_RuntimeMethod_var), NULL);
+		NullCheck(L_3);
+		UnityEvent_1_RemoveListener_m1008B118B379B498B23E13BB88779719C22EB9EB(L_3, L_4, UnityEvent_1_RemoveListener_m1008B118B379B498B23E13BB88779719C22EB9EB_RuntimeMethod_var);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:64>
+		XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B* L_5 = __this->___grabInteractable;
+		NullCheck(L_5);
+		SelectExitEvent_t15DC0A39F9657BA9E6BAE6250D8D64C9671201F6* L_6;
+		L_6 = XRBaseInteractable_get_selectExited_m0296CEBB4427F63D460984FC32FA0C9C7ACED5A7_inline(L_5, NULL);
+		UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E* L_7 = (UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E*)il2cpp_codegen_object_new(UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E_il2cpp_TypeInfo_var);
+		UnityAction_1__ctor_mD74501F5FCCC37863163D5E7155B6C8B9B366C40(L_7, __this, (intptr_t)((void*)BeakerWaterPourer_OnReleased_m9DDDBF90128507725ED23CE99C68D82B9008D91F_RuntimeMethod_var), NULL);
+		NullCheck(L_6);
+		UnityEvent_1_RemoveListener_m4353C3D43531002B6FBE7556246DB0A261672F9B(L_6, L_7, UnityEvent_1_RemoveListener_m4353C3D43531002B6FBE7556246DB0A261672F9B_RuntimeMethod_var);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:65>
+		XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B* L_8 = __this->___grabInteractable;
+		NullCheck(L_8);
+		ActivateEvent_tA1D392B588AC99958CB847AE6911DC5131BCFB43* L_9;
+		L_9 = XRBaseInteractable_get_activated_m591B08E81EAFB0744FE55C38E48D4521CDC0D441_inline(L_8, NULL);
+		UnityAction_1_tF96B0EA61E25133CB537E4BDE3C90EF3387FF7E5* L_10 = (UnityAction_1_tF96B0EA61E25133CB537E4BDE3C90EF3387FF7E5*)il2cpp_codegen_object_new(UnityAction_1_tF96B0EA61E25133CB537E4BDE3C90EF3387FF7E5_il2cpp_TypeInfo_var);
+		UnityAction_1__ctor_mF849D1CE17A326AA2C8F72F3A2BDF6C3C987D4C1(L_10, __this, (intptr_t)((void*)BeakerWaterPourer_OnActivated_mF213A64722EB40FAE233CB216F171F0C94615529_RuntimeMethod_var), NULL);
+		NullCheck(L_9);
+		UnityEvent_1_RemoveListener_m4859FC160556C5E6D4AB6130DA291861EE9C9709(L_9, L_10, UnityEvent_1_RemoveListener_m4859FC160556C5E6D4AB6130DA291861EE9C9709_RuntimeMethod_var);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:66>
+		XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B* L_11 = __this->___grabInteractable;
+		NullCheck(L_11);
+		DeactivateEvent_tFE44262C3D8377F947FD46D4561BB9DAC7E0785D* L_12;
+		L_12 = XRBaseInteractable_get_deactivated_m7484298010CF9614EABA301EFA2BA9A4F0E35F7E_inline(L_11, NULL);
+		UnityAction_1_t004E838882A666E66702D0EC5DEA62C3733839C4* L_13 = (UnityAction_1_t004E838882A666E66702D0EC5DEA62C3733839C4*)il2cpp_codegen_object_new(UnityAction_1_t004E838882A666E66702D0EC5DEA62C3733839C4_il2cpp_TypeInfo_var);
+		UnityAction_1__ctor_mBDA1C72DBC9318EED1EF6E8E768E9E9FB88E487E(L_13, __this, (intptr_t)((void*)BeakerWaterPourer_OnDeactivated_m76ADB1BA5360A0415CE02F9199061BF14BCD9D54_RuntimeMethod_var), NULL);
+		NullCheck(L_12);
+		UnityEvent_1_RemoveListener_m5DE60F5A47ACA95CDCF0620441AF3B22B69A8F7D(L_12, L_13, UnityEvent_1_RemoveListener_m5DE60F5A47ACA95CDCF0620441AF3B22B69A8F7D_RuntimeMethod_var);
+	}
+
+IL_007e:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:68>
+		return;
+	}
+}
+// Method Definition Index: 75009
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerWaterPourer_OnGrabbed_mD752EA6550D287FF4651BF453E9BE82561E930B0 (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, SelectEnterEventArgs_t9220B1E6A9BB5A847C0476949ACE0182430BB938* ___0_args, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:70>
+		__this->___isGrabbed = (bool)1;
+		return;
+	}
+}
+// Method Definition Index: 75010
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerWaterPourer_OnReleased_m9DDDBF90128507725ED23CE99C68D82B9008D91F (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, SelectExitEventArgs_t56125CE0360D37AC0B50EB6066B5AB5957EF559A* ___0_args, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:74>
+		__this->___isGrabbed = (bool)0;
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:75>
+		BeakerWaterPourer_StopPouring_m46829AF4096528A019B72C530330F6294A8D763D(__this, NULL);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:76>
+		return;
+	}
+}
+// Method Definition Index: 75011
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerWaterPourer_OnActivated_mF213A64722EB40FAE233CB216F171F0C94615529 (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, ActivateEventArgs_tAC81C18EA24D76411EE5A5D61523A551CCB46C3E* ___0_args, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:78>
+		__this->___isPouringButtonHeld = (bool)1;
+		return;
+	}
+}
+// Method Definition Index: 75012
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerWaterPourer_OnDeactivated_m76ADB1BA5360A0415CE02F9199061BF14BCD9D54 (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, DeactivateEventArgs_t7AE1163C39B5B95A4501EC961D8D643C369774D0* ___0_args, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:79>
+		BeakerWaterPourer_StopPouring_m46829AF4096528A019B72C530330F6294A8D763D(__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 75013
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerWaterPourer_Update_mB1041A8901328054967193A308931E20AFC8AC25 (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:83>
+		bool L_0 = __this->___isGrabbed;
+		if (!L_0)
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		bool L_1 = __this->___isPouringButtonHeld;
+		if (!L_1)
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* L_2 = __this->___currentTarget;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_3;
+		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		float L_4 = __this->___currentVolume;
+		if ((!(((float)L_4) > ((float)(0.0f)))))
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:85>
+		BeakerWaterPourer_PourLiquidSmoothly_mA2953A674795F0828B3B8BF5CDE86973D0342806(__this, NULL);
+		return;
+	}
+
+IL_0032:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:89>
+		BeakerWaterPourer_StopPouringEffects_m0FEC5BE7EC3EC5615EC64D771E8CDD369800C4F4(__this, NULL);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:91>
+		return;
+	}
+}
+// Method Definition Index: 75014
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerWaterPourer_PourLiquidSmoothly_mA2953A674795F0828B3B8BF5CDE86973D0342806 (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:95>
+		float L_0 = __this->___pourRate;
+		float L_1;
+		L_1 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		V_0 = ((float)il2cpp_codegen_multiply(L_0, L_1));
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:96>
+		float L_2 = V_0;
+		float L_3 = __this->___currentVolume;
+		float L_4;
+		L_4 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_2, L_3, NULL);
+		V_0 = L_4;
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:98>
+		BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* L_5 = __this->___currentTarget;
+		String_t* L_6 = __this->___liquidName;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_7 = __this->___liquidColor;
+		float L_8 = V_0;
+		NullCheck(L_5);
+		BeakerReceiver_AddLiquid_m6A4E62451DB839854A56163FCD5D8EABB418470D(L_5, L_6, L_7, L_8, NULL);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:100>
+		float L_9 = __this->___currentVolume;
+		float L_10 = V_0;
+		__this->___currentVolume = ((float)il2cpp_codegen_subtract(L_9, L_10));
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:101>
+		float L_11 = __this->___currentVolume;
+		float L_12 = __this->___maxVolume;
+		float L_13;
+		L_13 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_11, (0.0f), L_12, NULL);
+		__this->___currentVolume = L_13;
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:103>
+		BeakerWaterPourer_UpdateOwnLiquidVisual_mC35A258BF9CCD9187141587D95F2E1DC63186848(__this, NULL);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:104>
+		BeakerWaterPourer_PlayPourEffect_mC26E466799C320D086C955BF391C07A5C95B1AAE(__this, NULL);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:105>
+		return;
+	}
+}
+// Method Definition Index: 75015
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerWaterPourer_UpdateOwnLiquidVisual_mC35A258BF9CCD9187141587D95F2E1DC63186848 (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:109>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___liquid;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:109>
+		return;
+	}
+
+IL_000f:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:111>
+		float L_2 = __this->___currentVolume;
+		if ((!(((float)L_2) <= ((float)(0.0f)))))
+		{
+			goto IL_002e;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:113>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = __this->___liquid;
+		NullCheck(L_3);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4;
+		L_4 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_3, NULL);
+		NullCheck(L_4);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_4, (bool)0, NULL);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:114>
+		return;
+	}
+
+IL_002e:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:117>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = __this->___liquid;
+		NullCheck(L_5);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6;
+		L_6 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_5, NULL);
+		NullCheck(L_6);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_6, (bool)1, NULL);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:119>
+		float L_7 = __this->___currentVolume;
+		float L_8 = __this->___maxVolume;
+		V_0 = ((float)(L_7/L_8));
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:120>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_9 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___fullScale);
+		float L_10 = L_9->___y;
+		float L_11 = V_0;
+		V_1 = ((float)il2cpp_codegen_multiply(L_10, L_11));
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:123>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12 = __this->___liquid;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = __this->___initialLocalPosition;
+		NullCheck(L_12);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_12, L_13, NULL);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:126>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14 = __this->___liquid;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_15 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___fullScale);
+		float L_16 = L_15->___x;
+		float L_17 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_18 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___fullScale);
+		float L_19 = L_18->___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20;
+		memset((&L_20), 0, sizeof(L_20));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_20), L_16, L_17, L_19, NULL);
+		NullCheck(L_14);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_14, L_20, NULL);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:128>
+		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_21 = __this->___liquidRenderer;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_22;
+		L_22 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_21, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_22)
+		{
+			goto IL_00b7;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:130>
+		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_23 = __this->___liquidRenderer;
+		NullCheck(L_23);
+		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_24;
+		L_24 = Renderer_get_material_m5BA2A00816C4CC66580D4B2E409CF10718C15656(L_23, NULL);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_25 = __this->___liquidColor;
+		NullCheck(L_24);
+		Material_set_color_m5C32DEBB215FF9EE35E7B575297D8C2F29CC2A2D(L_24, L_25, NULL);
+	}
+
+IL_00b7:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:132>
+		return;
+	}
+}
+// Method Definition Index: 75016
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerWaterPourer_PlayPourEffect_mC26E466799C320D086C955BF391C07A5C95B1AAE (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:136>
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_0 = __this->___pourEffect;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_2 = __this->___pourEffect;
+		NullCheck(L_2);
+		bool L_3;
+		L_3 = ParticleSystem_get_isPlaying_mC5170DA3C904670B88200C8DA1E0F8FC1BC7C42B(L_2, NULL);
+		if (L_3)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:136>
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_4 = __this->___pourEffect;
+		NullCheck(L_4);
+		ParticleSystem_Play_mD943E601BFE16CB9BB5D1F5E6AED5C36F5F11EF5(L_4, NULL);
+	}
+
+IL_0026:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:137>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5 = __this->___pourAudio;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_6;
+		L_6 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_6)
+		{
+			goto IL_004c;
+		}
+	}
+	{
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_7 = __this->___pourAudio;
+		NullCheck(L_7);
+		bool L_8;
+		L_8 = AudioSource_get_isPlaying_mC203303F2F7146B2C056CB47B9391463FDF408FC(L_7, NULL);
+		if (L_8)
+		{
+			goto IL_004c;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:137>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_9 = __this->___pourAudio;
+		NullCheck(L_9);
+		AudioSource_Play_m95DF07111C61D0E0F00257A00384D31531D590C3(L_9, NULL);
+	}
+
+IL_004c:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:138>
+		return;
+	}
+}
+// Method Definition Index: 75017
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerWaterPourer_StopPouring_m46829AF4096528A019B72C530330F6294A8D763D (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:142>
+		__this->___isPouringButtonHeld = (bool)0;
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:143>
+		BeakerWaterPourer_StopPouringEffects_m0FEC5BE7EC3EC5615EC64D771E8CDD369800C4F4(__this, NULL);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:144>
+		return;
+	}
+}
+// Method Definition Index: 75018
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerWaterPourer_StopPouringEffects_m0FEC5BE7EC3EC5615EC64D771E8CDD369800C4F4 (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:148>
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_0 = __this->___pourEffect;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_2 = __this->___pourEffect;
+		NullCheck(L_2);
+		bool L_3;
+		L_3 = ParticleSystem_get_isPlaying_mC5170DA3C904670B88200C8DA1E0F8FC1BC7C42B(L_2, NULL);
+		if (!L_3)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:148>
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_4 = __this->___pourEffect;
+		NullCheck(L_4);
+		ParticleSystem_Stop_m2D8D4967496EF0F5BFEF679C49A9E65A9646C423(L_4, NULL);
+	}
+
+IL_0026:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:149>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5 = __this->___pourAudio;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_6;
+		L_6 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_6)
+		{
+			goto IL_004c;
+		}
+	}
+	{
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_7 = __this->___pourAudio;
+		NullCheck(L_7);
+		bool L_8;
+		L_8 = AudioSource_get_isPlaying_mC203303F2F7146B2C056CB47B9391463FDF408FC(L_7, NULL);
+		if (!L_8)
+		{
+			goto IL_004c;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:149>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_9 = __this->___pourAudio;
+		NullCheck(L_9);
+		AudioSource_Stop_m318F17F17A147C77FF6E0A5A7A6BE057DB90F537(L_9, NULL);
+	}
+
+IL_004c:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:150>
+		return;
+	}
+}
+// Method Definition Index: 75019
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerWaterPourer_SetTarget_m6B74E14E387FC4D91370D358AF5ED747D71EF94A (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* ___0_receiver, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:152>
+		BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* L_0 = ___0_receiver;
+		__this->___currentTarget = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentTarget), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 75020
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerWaterPourer_ClearTarget_mE9341934281BED65B654AE5466D4693589D22424 (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* ___0_receiver, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:156>
+		BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* L_0 = __this->___currentTarget;
+		BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* L_1 = ___0_receiver;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_2;
+		L_2 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, L_1, NULL);
+		if (!L_2)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:156>
+		__this->___currentTarget = (BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentTarget), (void*)(BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9*)NULL);
+	}
+
+IL_0015:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:157>
+		return;
+	}
+}
+// Method Definition Index: 75021
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BeakerWaterPourer__ctor_mA87322FCC333FA954650C86C0F91407DA90D7880 (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral46580D65357E6BC22728934BD6BC047227EFE0E6);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:8>
+		__this->___liquidName = _stringLiteral46580D65357E6BC22728934BD6BC047227EFE0E6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___liquidName), (void*)_stringLiteral46580D65357E6BC22728934BD6BC047227EFE0E6);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:9>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		L_0 = Color_get_cyan_m182A29E7475C0A98ACC03E1CF5252BAB83F0BA31_inline(NULL);
+		__this->___liquidColor = L_0;
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:10>
+		__this->___pourRate = (10.0f);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:15>
+		__this->___maxVolume = (100.0f);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:16>
+		__this->___currentVolume = (100.0f);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75022
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* LiquidArea_get_Receiver_mD5E15872724CFCAAC0D90CB3C9223018CF527DC7 (LiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/LiquidArea.cs:7>
+		BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* L_0 = __this->___beakerReceiver;
+		return L_0;
+	}
+}
+// Method Definition Index: 75023
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LiquidArea_Reset_m151003A83F8E14C6AD113E09DBB5F959E29CC1FC (LiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponentInParent_TisBeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9_mFC6098CB63EB5C58844B95099FDCF362094F65EB_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/LiquidArea.cs:11>
+		BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* L_0;
+		L_0 = Component_GetComponentInParent_TisBeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9_mFC6098CB63EB5C58844B95099FDCF362094F65EB(__this, Component_GetComponentInParent_TisBeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9_mFC6098CB63EB5C58844B95099FDCF362094F65EB_RuntimeMethod_var);
+		__this->___beakerReceiver = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___beakerReceiver), (void*)L_0);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/LiquidArea.cs:12>
+		return;
+	}
+}
+// Method Definition Index: 75024
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LiquidArea__ctor_m24F0B4AFF6F3B5E43ED73B8EFE233D9BD6631497 (LiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75025
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LiquidRecipe__ctor_m9F96F95C652AC57CBCD331D04CBBE917D9F8FDD8 (LiquidRecipe_tF0CF4BB7A9361ABE25FE752E866A7D38F7F41235* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral46580D65357E6BC22728934BD6BC047227EFE0E6);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4DDC443C104C995C485AECF4EF17C8D99FB5BDC1);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA46B7E83978907BF371D4FD270BC35CC71014C5E);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/LiquidRecipe.cs:6>
+		__this->___liquidA = _stringLiteral46580D65357E6BC22728934BD6BC047227EFE0E6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___liquidA), (void*)_stringLiteral46580D65357E6BC22728934BD6BC047227EFE0E6);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/LiquidRecipe.cs:7>
+		__this->___liquidB = _stringLiteralA46B7E83978907BF371D4FD270BC35CC71014C5E;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___liquidB), (void*)_stringLiteralA46B7E83978907BF371D4FD270BC35CC71014C5E);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/LiquidRecipe.cs:10>
+		__this->___resultLiquidName = _stringLiteral4DDC443C104C995C485AECF4EF17C8D99FB5BDC1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___resultLiquidName), (void*)_stringLiteral4DDC443C104C995C485AECF4EF17C8D99FB5BDC1);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/LiquidRecipe.cs:11>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		L_0 = Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_inline(NULL);
+		__this->___resultColor = L_0;
+		ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75026
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PourPointDetector_Reset_m499EC252223EEE4B60BB710D0C0C415DC7D70E54 (PourPointDetector_t4E93987F4B72173B4C91ED991384A108520A2543* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponentInParent_TisBeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533_m9CF3DCC81C4519AA62BDB09BD4054C4D279C955F_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/PourPointDetector.cs:9>
+		BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* L_0;
+		L_0 = Component_GetComponentInParent_TisBeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533_m9CF3DCC81C4519AA62BDB09BD4054C4D279C955F(__this, Component_GetComponentInParent_TisBeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533_m9CF3DCC81C4519AA62BDB09BD4054C4D279C955F_RuntimeMethod_var);
+		__this->___pourer = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___pourer), (void*)L_0);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/PourPointDetector.cs:10>
+		return;
+	}
+}
+// Method Definition Index: 75027
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PourPointDetector_OnTriggerEnter_m0A571098656A056B6B3F95D5522F69E8AA2B823D (PourPointDetector_t4E93987F4B72173B4C91ED991384A108520A2543* __this, Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* ___0_other, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisLiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147_m318738E2A66370BAD9E522FC275DDCEEFEF53630_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	LiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147* V_0 = NULL;
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/PourPointDetector.cs:14>
+		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_0 = ___0_other;
+		NullCheck(L_0);
+		LiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147* L_1;
+		L_1 = Component_GetComponent_TisLiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147_m318738E2A66370BAD9E522FC275DDCEEFEF53630(L_0, Component_GetComponent_TisLiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147_m318738E2A66370BAD9E522FC275DDCEEFEF53630_RuntimeMethod_var);
+		V_0 = L_1;
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/PourPointDetector.cs:16>
+		LiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147* L_2 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_3;
+		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_0021;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/PourPointDetector.cs:18>
+		BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* L_4 = __this->___pourer;
+		LiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147* L_5 = V_0;
+		NullCheck(L_5);
+		BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* L_6;
+		L_6 = LiquidArea_get_Receiver_mD5E15872724CFCAAC0D90CB3C9223018CF527DC7_inline(L_5, NULL);
+		NullCheck(L_4);
+		BeakerWaterPourer_SetTarget_m6B74E14E387FC4D91370D358AF5ED747D71EF94A_inline(L_4, L_6, NULL);
+	}
+
+IL_0021:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/PourPointDetector.cs:20>
+		return;
+	}
+}
+// Method Definition Index: 75028
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PourPointDetector_OnTriggerExit_mCCEDE6D148DC71C08AB961E0077F3C0BD1167A84 (PourPointDetector_t4E93987F4B72173B4C91ED991384A108520A2543* __this, Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* ___0_other, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisLiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147_m318738E2A66370BAD9E522FC275DDCEEFEF53630_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	LiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147* V_0 = NULL;
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/PourPointDetector.cs:24>
+		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_0 = ___0_other;
+		NullCheck(L_0);
+		LiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147* L_1;
+		L_1 = Component_GetComponent_TisLiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147_m318738E2A66370BAD9E522FC275DDCEEFEF53630(L_0, Component_GetComponent_TisLiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147_m318738E2A66370BAD9E522FC275DDCEEFEF53630_RuntimeMethod_var);
+		V_0 = L_1;
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/PourPointDetector.cs:26>
+		LiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147* L_2 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_3;
+		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_0021;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/PourPointDetector.cs:28>
+		BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* L_4 = __this->___pourer;
+		LiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147* L_5 = V_0;
+		NullCheck(L_5);
+		BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* L_6;
+		L_6 = LiquidArea_get_Receiver_mD5E15872724CFCAAC0D90CB3C9223018CF527DC7_inline(L_5, NULL);
+		NullCheck(L_4);
+		BeakerWaterPourer_ClearTarget_mE9341934281BED65B654AE5466D4693589D22424(L_4, L_6, NULL);
+	}
+
+IL_0021:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/PourPointDetector.cs:30>
+		return;
+	}
+}
+// Method Definition Index: 75029
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PourPointDetector__ctor_mA3FF77D57BF17D8E3913857A87400FC23B26E228 (PourPointDetector_t4E93987F4B72173B4C91ED991384A108520A2543* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75030
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VRDoor_Start_m776B006B1AD42141E72D81BB41F03984C83BC79D (VRDoor_t91DD47B2FC9FF7B82CA0763F4BC146EE7CA3DF0D* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:20>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___doorPivot;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:22>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2;
+		L_2 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		__this->___doorPivot = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___doorPivot), (void*)L_2);
+	}
+
+IL_001a:
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:25>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = __this->___doorPivot;
+		NullCheck(L_3);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_4;
+		L_4 = Transform_get_localRotation_mD53D37611A5DAE93EC6C7BBCAC337408C5CACA77(L_3, NULL);
+		__this->___closedRotation = L_4;
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:26>
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:27>
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:28>
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:29>
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:30>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = __this->___doorPivot;
+		NullCheck(L_5);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
+		L_6 = Transform_get_localEulerAngles_m358AA9AE8FA24FD1BB7842D231C8644D1C2910C6(L_5, NULL);
+		float L_7 = L_6.___x;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8 = __this->___doorPivot;
+		NullCheck(L_8);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		L_9 = Transform_get_localEulerAngles_m358AA9AE8FA24FD1BB7842D231C8644D1C2910C6(L_8, NULL);
+		float L_10 = L_9.___y;
+		float L_11 = __this->___openAngle;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12 = __this->___doorPivot;
+		NullCheck(L_12);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
+		L_13 = Transform_get_localEulerAngles_m358AA9AE8FA24FD1BB7842D231C8644D1C2910C6(L_12, NULL);
+		float L_14 = L_13.___z;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_15;
+		L_15 = Quaternion_Euler_m9262AB29E3E9CE94EF71051F38A28E82AEC73F90_inline(L_7, ((float)il2cpp_codegen_add(L_10, L_11)), L_14, NULL);
+		__this->___openedRotation = L_15;
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:31>
+		return;
+	}
+}
+// Method Definition Index: 75031
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VRDoor_Update_m8A8CE826F6B0A94988ED0F2A4BCA0160D9F9772D (VRDoor_t91DD47B2FC9FF7B82CA0763F4BC146EE7CA3DF0D* __this, const RuntimeMethod* method) 
+{
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 G_B3_0;
+	memset((&G_B3_0), 0, sizeof(G_B3_0));
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:35>
+		bool L_0 = __this->___isOpen;
+		if (L_0)
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_1 = __this->___closedRotation;
+		G_B3_0 = L_1;
+		goto IL_0016;
+	}
+
+IL_0010:
+	{
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_2 = __this->___openedRotation;
+		G_B3_0 = L_2;
+	}
+
+IL_0016:
+	{
+		V_0 = G_B3_0;
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:37>
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:38>
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:39>
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:40>
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:41>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = __this->___doorPivot;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = __this->___doorPivot;
+		NullCheck(L_4);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_5;
+		L_5 = Transform_get_localRotation_mD53D37611A5DAE93EC6C7BBCAC337408C5CACA77(L_4, NULL);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_6 = V_0;
+		float L_7;
+		L_7 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		float L_8 = __this->___speed;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_9;
+		L_9 = Quaternion_Lerp_m259606226726C2F46E079A5A688B9E24FF7E9A0D_inline(L_5, L_6, ((float)il2cpp_codegen_multiply(L_7, L_8)), NULL);
+		NullCheck(L_3);
+		Transform_set_localRotation_mAB4A011D134BA58AB780BECC0025CA65F16185FA(L_3, L_9, NULL);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:42>
+		return;
+	}
+}
+// Method Definition Index: 75032
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VRDoor_ToggleDoor_m72867779AEC05E0E6A50F4B8AF4A5F61320744D2 (VRDoor_t91DD47B2FC9FF7B82CA0763F4BC146EE7CA3DF0D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:46>
+		bool L_0 = __this->___isOpen;
+		__this->___isOpen = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:47>
+		return;
+	}
+}
+// Method Definition Index: 75033
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VRDoor_OpenDoor_mAEACE4323B4D6D25DF2F7F8F60F4D2DC652C806F (VRDoor_t91DD47B2FC9FF7B82CA0763F4BC146EE7CA3DF0D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:51>
+		__this->___isOpen = (bool)1;
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:52>
+		return;
+	}
+}
+// Method Definition Index: 75034
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VRDoor_CloseDoor_m99BED31F14052CB438CAA64B86F46425869A22E0 (VRDoor_t91DD47B2FC9FF7B82CA0763F4BC146EE7CA3DF0D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:56>
+		__this->___isOpen = (bool)0;
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:57>
+		return;
+	}
+}
+// Method Definition Index: 75035
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VRDoor__ctor_m629114204C70EF748F59289124DD8EF63B4DB355 (VRDoor_t91DD47B2FC9FF7B82CA0763F4BC146EE7CA3DF0D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:8>
+		__this->___openAngle = (90.0f);
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/VRDoor.cs:10>
+		__this->___speed = (3.0f);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75036
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____12886BBBF9BD7D55076DE09BCD784539865D9F6D990443E21846E04C0E288346_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____7AB6DCB4C2CEF4A9113CA0BCCB787FEDC966C8A8D05620B32316EADEB9B89D87_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)238));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____12886BBBF9BD7D55076DE09BCD784539865D9F6D990443E21846E04C0E288346_FieldInfo_var) };
+		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_1, L_2, NULL);
+		(&V_0)->___FilePathsData = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___FilePathsData), (void*)L_1);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)112));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = L_3;
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_5 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____7AB6DCB4C2CEF4A9113CA0BCCB787FEDC966C8A8D05620B32316EADEB9B89D87_FieldInfo_var) };
+		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_4, L_5, NULL);
+		(&V_0)->___TypesData = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___TypesData), (void*)L_4);
+		(&V_0)->___TotalFiles = 6;
+		(&V_0)->___TotalTypes = 6;
+		(&V_0)->___IsEditorOnly = (bool)0;
+		MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E L_6 = V_0;
+		return L_6;
+	}
+}
+// Method Definition Index: 75037
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_pinvoke(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke& marshaled)
+{
+	marshaled.___FilePathsData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___FilePathsData);
+	marshaled.___TypesData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___TypesData);
+	marshaled.___TotalTypes = unmarshaled.___TotalTypes;
+	marshaled.___TotalFiles = unmarshaled.___TotalFiles;
+	marshaled.___IsEditorOnly = static_cast<int32_t>(unmarshaled.___IsEditorOnly);
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_pinvoke_back(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke& marshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled)
+{
+	unmarshaled.___FilePathsData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___FilePathsData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData));
+	unmarshaled.___TypesData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___TypesData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData));
+	int32_t unmarshaledTotalTypes_temp_2 = 0;
+	unmarshaledTotalTypes_temp_2 = marshaled.___TotalTypes;
+	unmarshaled.___TotalTypes = unmarshaledTotalTypes_temp_2;
+	int32_t unmarshaledTotalFiles_temp_3 = 0;
+	unmarshaledTotalFiles_temp_3 = marshaled.___TotalFiles;
+	unmarshaled.___TotalFiles = unmarshaledTotalFiles_temp_3;
+	bool unmarshaledIsEditorOnly_temp_4 = false;
+	unmarshaledIsEditorOnly_temp_4 = static_cast<bool>(marshaled.___IsEditorOnly);
+	unmarshaled.___IsEditorOnly = unmarshaledIsEditorOnly_temp_4;
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_pinvoke_cleanup(MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke& marshaled)
+{
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___FilePathsData);
+	marshaled.___FilePathsData = NULL;
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___TypesData);
+	marshaled.___TypesData = NULL;
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_com(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com& marshaled)
+{
+	marshaled.___FilePathsData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___FilePathsData);
+	marshaled.___TypesData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___TypesData);
+	marshaled.___TotalTypes = unmarshaled.___TotalTypes;
+	marshaled.___TotalFiles = unmarshaled.___TotalFiles;
+	marshaled.___IsEditorOnly = static_cast<int32_t>(unmarshaled.___IsEditorOnly);
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_com_back(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com& marshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled)
+{
+	unmarshaled.___FilePathsData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___FilePathsData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData));
+	unmarshaled.___TypesData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___TypesData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData));
+	int32_t unmarshaledTotalTypes_temp_2 = 0;
+	unmarshaledTotalTypes_temp_2 = marshaled.___TotalTypes;
+	unmarshaled.___TotalTypes = unmarshaledTotalTypes_temp_2;
+	int32_t unmarshaledTotalFiles_temp_3 = 0;
+	unmarshaledTotalFiles_temp_3 = marshaled.___TotalFiles;
+	unmarshaled.___TotalFiles = unmarshaledTotalFiles_temp_3;
+	bool unmarshaledIsEditorOnly_temp_4 = false;
+	unmarshaledIsEditorOnly_temp_4 = static_cast<bool>(marshaled.___IsEditorOnly);
+	unmarshaled.___IsEditorOnly = unmarshaledIsEditorOnly_temp_4;
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_com_cleanup(MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com& marshaled)
+{
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___FilePathsData);
+	marshaled.___FilePathsData = NULL;
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___TypesData);
+	marshaled.___TypesData = NULL;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 51619
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline (float ___0_value, float ___1_min, float ___2_max, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_value;
+		float L_1 = ___1_min;
+		if ((((float)L_0) < ((float)L_1)))
+		{
+			goto IL_000c;
+		}
+	}
+	{
+		float L_2 = ___0_value;
+		float L_3 = ___2_max;
+		if ((((float)L_2) > ((float)L_3)))
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		float L_4 = ___0_value;
+		return L_4;
+	}
+
+IL_000a:
+	{
+		float L_5 = ___2_max;
+		return L_5;
+	}
+
+IL_000c:
+	{
+		float L_6 = ___1_min;
+		return L_6;
+	}
+}
+// Method Definition Index: 51351
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_Lerp_mE79F87889843ECDC188E4CB5B5E1F1B2256E5EBE_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_a, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		float L_0 = ___2_t;
+		float L_1;
+		L_1 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_0, NULL);
+		___2_t = L_1;
+		il2cpp_codegen_initobj((&V_0), sizeof(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F));
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_2 = ___0_a;
+		float L_3 = L_2.___r;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_4 = ___1_b;
+		float L_5 = L_4.___r;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_6 = ___0_a;
+		float L_7 = L_6.___r;
+		float L_8 = ___2_t;
+		(&V_0)->___r = ((float)il2cpp_codegen_add(L_3, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_5, L_7)), L_8))));
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_9 = ___0_a;
+		float L_10 = L_9.___g;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_11 = ___1_b;
+		float L_12 = L_11.___g;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_13 = ___0_a;
+		float L_14 = L_13.___g;
+		float L_15 = ___2_t;
+		(&V_0)->___g = ((float)il2cpp_codegen_add(L_10, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_12, L_14)), L_15))));
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_16 = ___0_a;
+		float L_17 = L_16.___b;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_18 = ___1_b;
+		float L_19 = L_18.___b;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_20 = ___0_a;
+		float L_21 = L_20.___b;
+		float L_22 = ___2_t;
+		(&V_0)->___b = ((float)il2cpp_codegen_add(L_17, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_19, L_21)), L_22))));
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_23 = ___0_a;
+		float L_24 = L_23.___a;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_25 = ___1_b;
+		float L_26 = L_25.___a;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_27 = ___0_a;
+		float L_28 = L_27.___a;
+		float L_29 = ___2_t;
+		(&V_0)->___a = ((float)il2cpp_codegen_add(L_24, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_26, L_28)), L_29))));
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_30 = V_0;
+		return L_30;
+	}
+}
+// Method Definition Index: 51486
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		float L_2 = ___2_z;
+		__this->___z = L_2;
+		return;
+	}
+}
+// Method Definition Index: 51365
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_clear_m02E023A7D396B973288B3915F6F24FBF7E0DC81D_inline (const RuntimeMethod* method) 
+{
+	{
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (0.0f), (0.0f), (0.0f), (0.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 26317
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SelectEnterEvent_tBA2614C8C25D8794D5804C4F66195D74E64FC5D0* XRBaseInteractable_get_selectEntered_m07EED7E3339456AF56A5C5BF7F5F96A3FDB107C0_inline (XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.interaction.toolkit@4612b35e2aac/Runtime/Interaction/Interactables/XRBaseInteractable.cs:415>
+		SelectEnterEvent_tBA2614C8C25D8794D5804C4F66195D74E64FC5D0* L_0 = __this->___m_SelectEntered;
+		return L_0;
+	}
+}
+// Method Definition Index: 26319
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SelectExitEvent_t15DC0A39F9657BA9E6BAE6250D8D64C9671201F6* XRBaseInteractable_get_selectExited_m0296CEBB4427F63D460984FC32FA0C9C7ACED5A7_inline (XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.interaction.toolkit@4612b35e2aac/Runtime/Interaction/Interactables/XRBaseInteractable.cs:425>
+		SelectExitEvent_t15DC0A39F9657BA9E6BAE6250D8D64C9671201F6* L_0 = __this->___m_SelectExited;
+		return L_0;
+	}
+}
+// Method Definition Index: 26329
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ActivateEvent_tA1D392B588AC99958CB847AE6911DC5131BCFB43* XRBaseInteractable_get_activated_m591B08E81EAFB0744FE55C38E48D4521CDC0D441_inline (XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.interaction.toolkit@4612b35e2aac/Runtime/Interaction/Interactables/XRBaseInteractable.cs:475>
+		ActivateEvent_tA1D392B588AC99958CB847AE6911DC5131BCFB43* L_0 = __this->___m_Activated;
+		return L_0;
+	}
+}
+// Method Definition Index: 26331
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DeactivateEvent_tFE44262C3D8377F947FD46D4561BB9DAC7E0785D* XRBaseInteractable_get_deactivated_m7484298010CF9614EABA301EFA2BA9A4F0E35F7E_inline (XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.interaction.toolkit@4612b35e2aac/Runtime/Interaction/Interactables/XRBaseInteractable.cs:485>
+		DeactivateEvent_tFE44262C3D8377F947FD46D4561BB9DAC7E0785D* L_0 = __this->___m_Deactivated;
+		return L_0;
+	}
+}
+// Method Definition Index: 51602
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_a;
+		float L_1 = ___1_b;
+		if ((((float)L_0) < ((float)L_1)))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		float L_2 = ___1_b;
+		return L_2;
+	}
+
+IL_0006:
+	{
+		float L_3 = ___0_a;
+		return L_3;
+	}
+}
+// Method Definition Index: 51366
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_cyan_m182A29E7475C0A98ACC03E1CF5252BAB83F0BA31_inline (const RuntimeMethod* method) 
+{
+	{
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (0.0f), (1.0f), (1.0f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 51369
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_inline (const RuntimeMethod* method) 
+{
+	{
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (0.0f), (1.0f), (0.0f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 75022
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* LiquidArea_get_Receiver_mD5E15872724CFCAAC0D90CB3C9223018CF527DC7_inline (LiquidArea_t86FF37ED22B5A4147FC44E3A21494828B96D2147* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/LiquidArea.cs:7>
+		BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* L_0 = __this->___beakerReceiver;
+		return L_0;
+	}
+}
+// Method Definition Index: 75019
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BeakerWaterPourer_SetTarget_m6B74E14E387FC4D91370D358AF5ED747D71EF94A_inline (BeakerWaterPourer_t281ED3608BB9B94048B7EE45C540BE41710DE533* __this, BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* ___0_receiver, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/POLMAN/Sistem Intelegent/vrLab/Assets/Scripts/BeakerWaterPourer.cs:152>
+		BeakerReceiver_t14E35F56E3BBFAF516710555E21E069CF31E66C9* L_0 = ___0_receiver;
+		__this->___currentTarget = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentTarget), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 51565
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Euler_m9262AB29E3E9CE94EF71051F38A28E82AEC73F90_inline (float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		float L_0 = ___0_x;
+		(&V_0)->___x = ((float)il2cpp_codegen_multiply(L_0, (0.0174532924f)));
+		float L_1 = ___1_y;
+		(&V_0)->___y = ((float)il2cpp_codegen_multiply(L_1, (0.0174532924f)));
+		float L_2 = ___2_z;
+		(&V_0)->___z = ((float)il2cpp_codegen_multiply(L_2, (0.0174532924f)));
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_3;
+		L_3 = Quaternion_Internal_FromEulerRad_mD0C4C0EFE1D70EC0EA4A92B11F1A4D5B0A134E49((&V_0), NULL);
+		return L_3;
+	}
+}
+// Method Definition Index: 51543
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Lerp_m259606226726C2F46E079A5A688B9E24FF7E9A0D_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_a, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___2_t;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_1;
+		L_1 = Quaternion_Internal_Lerp_mB9D9E19C29CA86767758B70DCFF9DB7C65821B39((&___0_a), (&___1_b), L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 9004
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->____size;
+		return L_0;
+	}
+}
+// Method Definition Index: 9063
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_gshared_inline (Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->____current;
+		return L_0;
+	}
+}
+// Method Definition Index: 51621
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_value;
+		if ((((float)L_0) < ((float)(0.0f))))
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		float L_1 = ___0_value;
+		if ((((float)L_1) > ((float)(1.0f))))
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		float L_2 = ___0_value;
+		return L_2;
+	}
+
+IL_0012:
+	{
+		return (1.0f);
+	}
+
+IL_0018:
+	{
+		return (0.0f);
+	}
+}
+// Method Definition Index: 51339
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_r;
+		__this->___r = L_0;
+		float L_1 = ___1_g;
+		__this->___g = L_1;
+		float L_2 = ___2_b;
+		__this->___b = L_2;
+		float L_3 = ___3_a;
+		__this->___a = L_3;
+		return;
+	}
+}

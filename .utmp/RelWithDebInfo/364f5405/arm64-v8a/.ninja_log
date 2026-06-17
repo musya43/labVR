@@ -1,0 +1,12 @@
+# ninja log v5
+104	391	8019492847459216	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	12dcf242f2164dfa
+393	672	8019492849657302	D:/POLMAN/Sistem Intelegent/projekVR/vrLab/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/364f5405/obj/arm64-v8a/libswappywrapper.so	2da13b00481bff61
+40	1862	8019492861972126	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	cf06e8358601e5bf
+56	1875	8019492862168867	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	4e0e353df7ac6fb5
+27	1894	8019492862390064	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	a1df88e31446bd50
+15	1949	8019492862992709	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	2ee4f30578c744ae
+92	1969	8019492863184198	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	185b7cbfbc04d4a8
+80	2093	8019492864456582	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	b5ad21d9b1097ece
+67	2271	8019492866247310	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	95849341a371b01f
+2	2344	8019492866939662	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	523806e314f5b7bd
+2344	2449	8019492868039641	D:/POLMAN/Sistem Intelegent/projekVR/vrLab/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/364f5405/obj/arm64-v8a/libgame.so	57b555b048d91fe9
